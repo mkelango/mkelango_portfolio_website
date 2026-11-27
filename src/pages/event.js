@@ -42,7 +42,7 @@ module.exports = function event(e) {
       ${K.field('Who it is for', e.who)}
       ${K.field('Price', `<span class="price">${e.price}</span>`)}
     </dl>
-    <p class="xs faint mt-sm rv">${e.priceNote} ${e.venue}. As at ${site.asAt}.</p>
+    <p class="xs faint mt-sm rv">${e.priceNote} ${e.venue}. Prices as at ${site.pricesAsAt}; other details as at ${site.asAt}.</p>
   </div>
 </section>
 

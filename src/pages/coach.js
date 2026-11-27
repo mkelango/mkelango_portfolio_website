@@ -40,7 +40,7 @@ module.exports = function coach(c) {
       ${K.field('Band', `<span class="price">${c.price}</span>`)}
       ${K.field('Volume', c.volume)}
     </dl>
-    <p class="xs faint mt-sm rv">${c.priceNote} Bands as at ${site.asAt}.</p>
+    <p class="xs faint mt-sm rv">${c.priceNote} Bands as at ${site.pricesAsAt}.</p>
   </div>
 </section>
 

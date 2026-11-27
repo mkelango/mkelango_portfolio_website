@@ -62,7 +62,7 @@ module.exports = function boxedSet() {
       <aside class="aside-sticky rv" id="order">
         <div class="mark-box" style="background:var(--surface)">
           <span class="kicker">The set</span>
-          <p class="price" style="margin-top:.7rem">₹4,800</p>
+          <p class="price" style="margin-top:.7rem">₹2,400</p>
           <p class="sm mute" style="margin-top:.5rem">${n} books, slipcase, Ladder canvas, Coherence Matrix pad. ${soon.map(b => b.title).join(' and ')} on publication.</p>
           <div style="margin-top:1rem">${K.fields([['Ships', 'India · 5–7 days'], ['International', 'On request'], ['Signed', 'On request, no charge']])}</div>
           <form class="sub" style="margin-top:1.1rem" data-form="boxed-set" data-ref="the-stack">

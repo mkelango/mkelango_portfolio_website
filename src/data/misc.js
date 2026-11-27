@@ -54,6 +54,12 @@ const evidenceStandard = [
 const evidenceLog = [
   {
     date: '27 November 2026', type: 'Prices changed',
+    title: 'Every other published price halved',
+    body: 'Following the program bands, every other published price is now half what it was. Coaching: The Founder’s Table ₹30L – ₹50L+ a year (was ₹60L – ₹1cr+), The Board Seat ₹12.5L – ₹27.5L a year (was ₹25L – ₹55L), practitioner certification ₹1.75L (was ₹3.5L). Speaking: keynote ₹4L – ₹12.5L (was ₹8L – ₹25L), leadership offsite ₹6L – ₹17.5L (was ₹12L – ₹35L), board session ₹5L – ₹10L (was ₹10L – ₹20L). Events: The Inevitable Summit ₹22,500 – ₹92,500 (was ₹45,000 – ₹1,85,000), Moonshot Day ₹1,25,000 (was ₹2,50,000), The Chairman’s Table ₹37,500 (was ₹75,000), CCi Live ₹250 – ₹1,000 with a ₹250 student rate (was ₹500 – ₹2,000, student ₹500), the Flywheel Clinic ₹4,750 per team (was ₹9,500). Shop: printed instruments ₹600 – ₹1,600 (was ₹1,200 – ₹3,200), digital items ₹2,450 – ₹6,000 (was ₹4,900 – ₹12,000), the boxed set ₹2,400 (was ₹4,800). Every price band on the site is now stated as at 27 November 2026; seat counts, benchmarks and other figures keep their own dates.',
+    grade: null
+  },
+  {
+    date: '27 November 2026', type: 'Prices changed',
     title: 'All six program bands halved',
     body: 'Every program price band is now half what it was: The Moonshot Intensive ₹22.5L – ₹1cr (was ₹45L – ₹2cr), The Coherence Audit ₹9L – ₹30L (was ₹18L – ₹60L), The Accelerated Organization Program ₹12.5L – ₹60L (was ₹25L – ₹1.2cr), AI Flywheel: The 90-Day Start ₹6L – ₹37.5L (was ₹12L – ₹75L), Reach, Read, Run Installation ₹10L – ₹45L (was ₹20L – ₹90L) and The CCi Sprint ₹1L – ₹7.5L (was ₹2L – ₹15L). Program bands are now stated as at 27 November 2026. Coaching, speaking, event and shop prices are unchanged.',
     grade: null
@@ -283,20 +289,20 @@ const showEpisodes = [
 /* ------------------------------------------------------------------- SHOP */
 
 const shopInstruments = [
-  { name: 'The Coherence Matrix pad', line: 'A3, 25 sheets. Every asset, every mechanism, the weightings printed on the sheet.', price: '₹2,400', tag: 'Portfolio' },
-  { name: 'The Ladder canvas', line: 'A2, 10 sheets. Rungs derived backwards, with the gating rung marked in brass.', price: '₹2,900', tag: 'Portfolio' },
-  { name: 'The 12-Traits assessment pad', line: 'A4, 50 sheets. Five maturity levels per trait, scored by hand, benchmark printed.', price: '₹1,800', tag: 'Architecture' },
-  { name: 'The Reach Card deck', line: '52 cards. WHY, BAR, SOURCE, TRIGGER, STOP — one Reach per card, written in ink.', price: '₹3,200', tag: 'Truth' },
-  { name: 'The Flywheel wheel', line: 'A2 print. Four layers, DRIVE hub, CORE rim. Marked up in the workshop, kept on the wall.', price: '₹1,600', tag: 'Compounding' },
-  { name: 'The CCi tear-down sheet', line: 'A3, 25 sheets. Feature map on one side, five localisation axes on the other. Tamil and English.', price: '₹1,200', tag: 'Entry' }
+  { name: 'The Coherence Matrix pad', line: 'A3, 25 sheets. Every asset, every mechanism, the weightings printed on the sheet.', price: '₹1,200', tag: 'Portfolio' },
+  { name: 'The Ladder canvas', line: 'A2, 10 sheets. Rungs derived backwards, with the gating rung marked in brass.', price: '₹1,450', tag: 'Portfolio' },
+  { name: 'The 12-Traits assessment pad', line: 'A4, 50 sheets. Five maturity levels per trait, scored by hand, benchmark printed.', price: '₹900', tag: 'Architecture' },
+  { name: 'The Reach Card deck', line: '52 cards. WHY, BAR, SOURCE, TRIGGER, STOP — one Reach per card, written in ink.', price: '₹1,600', tag: 'Truth' },
+  { name: 'The Flywheel wheel', line: 'A2 print. Four layers, DRIVE hub, CORE rim. Marked up in the workshop, kept on the wall.', price: '₹800', tag: 'Compounding' },
+  { name: 'The CCi tear-down sheet', line: 'A3, 25 sheets. Feature map on one side, five localisation axes on the other. Tamil and English.', price: '₹600', tag: 'Entry' }
 ];
 
 const shopDigital = [
-  { name: 'The AQ Deep Report', line: 'Trait-by-trait breakdown, the full benchmark set with sources and dates, and the three moves that shift the score fastest.', price: '₹4,900', tag: 'Architecture' },
-  { name: 'Flywheel implementation templates', line: 'The DRIVE pack — data gate checklist, success definition sheet, validation protocol, expansion standard.', price: '₹7,500', tag: 'Compounding' },
-  { name: 'The Reach library', line: 'Forty worked Reaches across sales, operations, finance and product. Each with its Source — the system of record — named.', price: '₹9,900', tag: 'Truth' },
-  { name: 'CCi Sprint, self-paced', line: 'The six-week sprint as a course. Tamil and English. Includes the tear-down and localisation worksheets.', price: '₹6,500', tag: 'Entry' },
-  { name: 'AI Flywheel 90-Day Start, self-paced', line: 'The programme structure without the delivery. For teams who want to run it themselves.', price: '₹12,000', tag: 'Compounding' }
+  { name: 'The AQ Deep Report', line: 'Trait-by-trait breakdown, the full benchmark set with sources and dates, and the three moves that shift the score fastest.', price: '₹2,450', tag: 'Architecture' },
+  { name: 'Flywheel implementation templates', line: 'The DRIVE pack — data gate checklist, success definition sheet, validation protocol, expansion standard.', price: '₹3,750', tag: 'Compounding' },
+  { name: 'The Reach library', line: 'Forty worked Reaches across sales, operations, finance and product. Each with its Source — the system of record — named.', price: '₹4,950', tag: 'Truth' },
+  { name: 'CCi Sprint, self-paced', line: 'The six-week sprint as a course. Tamil and English. Includes the tear-down and localisation worksheets.', price: '₹3,250', tag: 'Entry' },
+  { name: 'AI Flywheel 90-Day Start, self-paced', line: 'The programme structure without the delivery. For teams who want to run it themselves.', price: '₹6,000', tag: 'Compounding' }
 ];
 
 /* ------------------------------------------------- KNOWLEDGE INVESTOR */

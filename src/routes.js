@@ -251,7 +251,7 @@ function schemaFor(path) {
     case '/shop/digital/':
       return shopDigital.map(i => SEO.productNode(i, path));
     case '/shop/the-stack/':
-      return [SEO.productNode({ name: 'The Elango Stack — boxed set', line: boxLine, price: '₹4,800', tag: 'Books' }, path)];
+      return [SEO.productNode({ name: 'The Elango Stack — boxed set', line: boxLine, price: '₹2,400', tag: 'Books' }, path)];
     case '/evidence/':
       return [{
         '@type': 'DefinedTermSet', '@id': SEO.url(path) + '#standard',

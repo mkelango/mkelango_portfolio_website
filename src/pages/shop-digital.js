@@ -40,7 +40,7 @@ module.exports = function shopDigitalPage() {
     </div>
     <div class="note note--alert mt-sm rv">
       <span class="kicker note__k">Before launch</span>
-      <b>Payments are not yet connected.</b> Prices above are the intended bands as at ${site.asAt}.
+      <b>Payments are not yet connected.</b> Prices above are the intended bands as at ${site.pricesAsAt}.
     </div>
   </div>
 </section>

@@ -190,8 +190,8 @@ seats (events) · `Service` (coaching) · `WebApplication` + `Quiz` (diagnostics
 `Book` in a `BookSeries` (books) · `Article` (essays) · `PodcastSeries` (the show) ·
 `Product` (shop) · `DefinedTermSet` for the A/B/C standard (the evidence log).
 
-Price bands are parsed from the published Indian-notation strings — `₹18L – ₹60L` becomes
-`minPrice: 1800000, maxPrice: 6000000` — so schema and page can never disagree.
+Price bands are parsed from the published Indian-notation strings — `₹9L – ₹30L` becomes
+`minPrice: 900000, maxPrice: 3000000` — so schema and page can never disagree.
 No ISBN is invented; shop offers are `PreOrder` until payments are connected.
 
 ### AEO — answer engines

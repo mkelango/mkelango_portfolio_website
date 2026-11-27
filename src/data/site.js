@@ -8,6 +8,8 @@ const site = {
   tamil: 'உறுதி',
   founded: 2026,
   asAt: '26 August 2026',
+  pricesAsAt: '27 November 2026',  // every published price band: programs, coaching, speaking, events, shop
+  pricesAsAt: '27 November 2026',   // every published price band (programs, coaching, speaking, events, shop)
 
   // Persistent CTA pair — one free entry, one high-intent. Nothing in between.
   ctaFree: { label: 'Take the AQ Score', href: '/diagnostics/aq-score/' },

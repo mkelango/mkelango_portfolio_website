@@ -36,7 +36,7 @@ module.exports = function shopInstrumentsPage() {
     <div class="note note--alert mt-lg rv">
       <span class="kicker note__k">Before launch</span>
       <b>Payments and shipping are not yet connected.</b> Razorpay for domestic, Stripe for international,
-      and a published rate card for print shipping. Prices above are the intended bands as at ${site.asAt}.
+      and a published rate card for print shipping. Prices above are the intended bands as at ${site.pricesAsAt}.
     </div>
   </div>
 </section>

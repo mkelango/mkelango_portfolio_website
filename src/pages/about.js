@@ -97,10 +97,10 @@ module.exports = function about() {
         <thead><tr><th scope="col">Section</th><th scope="col">The test</th><th scope="col">You commit to</th><th scope="col">Duration</th><th scope="col">Band</th></tr></thead>
         <tbody>
           <tr><td><a href="/programs/">Programs</a></td><td>Has a curriculum and a defined outcome. Runs again.</td><td>A transformation with a syllabus</td><td>6 weeks – 12 months</td><td>₹1L – ₹1cr</td></tr>
-          <tr><td><a href="/events/">Events</a></td><td>Has a date and a room. Happens once.</td><td>Showing up</td><td>Half a day – 2 days</td><td>Free – ₹2.5L</td></tr>
-          <tr><td><a href="/coaching/">Coaching</a></td><td>Has me in it, personally, repeatedly. Their agenda.</td><td>Access</td><td>12 months, renewable</td><td>₹25L – ₹1cr+/yr</td></tr>
+          <tr><td><a href="/events/">Events</a></td><td>Has a date and a room. Happens once.</td><td>Showing up</td><td>Half a day – 2 days</td><td>Free – ₹1.25L</td></tr>
+          <tr><td><a href="/coaching/">Coaching</a></td><td>Has me in it, personally, repeatedly. Their agenda.</td><td>Access</td><td>12 months, renewable</td><td>₹12.5L – ₹50L+/yr</td></tr>
           <tr><td><a href="/explore/">Explore</a></td><td>Free. No transaction.</td><td>Attention</td><td>—</td><td>Free</td></tr>
-          <tr><td><a href="/shop/">Shop</a></td><td>A thing that ships or downloads.</td><td>A purchase</td><td>—</td><td>₹1,200 – ₹12,000</td></tr>
+          <tr><td><a href="/shop/">Shop</a></td><td>A thing that ships or downloads.</td><td>A purchase</td><td>—</td><td>₹600 – ₹6,000</td></tr>
         </tbody>
       </table>
     </div>

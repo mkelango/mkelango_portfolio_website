@@ -467,11 +467,11 @@ function itemListNode(path, name, items) {
 
 /* --------------------------------------------------------------- HELPERS */
 
-/* "₹18L – ₹60L" → { min: 1800000, max: 6000000 }.  Indian units, honestly parsed. */
+/* "₹9L – ₹30L" → { min: 900000, max: 3000000 }.  Indian units, honestly parsed. */
 function parseBand(s) {
   if (!s) return null;
   const nums = [];
-  if (/\bfree\b/i.test(s)) nums.push(0);   /* "Free – ₹9,500" has a floor of 0 */
+  if (/\bfree\b/i.test(s)) nums.push(0);   /* "Free – ₹4,750" has a floor of 0 */
   const re = /₹\s*([\d,.]+)\s*(cr|L|l)?/g;
   let m;
   while ((m = re.exec(s))) {

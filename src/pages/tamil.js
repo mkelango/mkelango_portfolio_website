@@ -104,7 +104,7 @@ module.exports = function tamil() {
             the framework was tested against people who had to make it work on Monday with the money they actually had.
           </p>
           <p class="sm mute" style="margin-top:.7rem">
-            Student rate ₹500. Concessions exist, are never advertised as scarce, and are not a marketing device.
+            Student rate ₹250. Concessions exist, are never advertised as scarce, and are not a marketing device.
             <strong style="color:var(--fg)">If price is still the reason you cannot come, write in.</strong>
           </p>
           <div class="mark-box__cap ta">விலை ஒருபோதும் தடையாக இருக்கக்கூடாது.</div>

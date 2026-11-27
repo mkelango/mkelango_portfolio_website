@@ -82,15 +82,15 @@ module.exports = function speaking() {
       <table class="tbl">
         <thead><tr><th scope="col">Format</th><th scope="col">Shape</th><th scope="col">Audience</th><th scope="col">Fee band</th></tr></thead>
         <tbody>
-          <tr><td>Conference keynote</td><td>45–60 minutes, one altitude, live instrument</td><td>200 – 3,000</td><td>₹8L – ₹25L</td></tr>
-          <tr><td>Leadership offsite</td><td>Half-day, scored live, written summary</td><td>10 – 80</td><td>₹12L – ₹35L</td></tr>
-          <tr><td>Board session</td><td>90 minutes, closed, Chatham House rule</td><td>6 – 15</td><td>₹10L – ₹20L</td></tr>
+          <tr><td>Conference keynote</td><td>45–60 minutes, one altitude, live instrument</td><td>200 – 3,000</td><td>₹4L – ₹12.5L</td></tr>
+          <tr><td>Leadership offsite</td><td>Half-day, scored live, written summary</td><td>10 – 80</td><td>₹6L – ₹17.5L</td></tr>
+          <tr><td>Board session</td><td>90 minutes, closed, Chatham House rule</td><td>6 – 15</td><td>₹5L – ₹10L</td></tr>
           <tr><td>Institutional / government</td><td>By convening. Flywheel and CORE material</td><td>Varies</td><td>By arrangement</td></tr>
           <tr><td>Student & MSME (Tamil Nadu)</td><td>Half-day, Tamil + English</td><td>200 – 500</td><td>No fee</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="xs faint mt">Bands as at ${site.asAt}. A band is not a negotiating position — it is the range, and where a session sits inside it depends on preparation and travel, not on the size of the host.</p>
+    <p class="xs faint mt">Bands as at ${site.pricesAsAt}. A band is not a negotiating position — it is the range, and where a session sits inside it depends on preparation and travel, not on the size of the host.</p>
   </div>
 </section>
 

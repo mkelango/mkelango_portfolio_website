@@ -28,7 +28,7 @@ module.exports = {
       { q: "How do I start working with M. K. Elango?",
         a: "Start with a diagnostic. Six instruments are free, run on the page, and need no email to begin — the AQ Score is twelve questions in about four minutes, and the shortest, The Three Questions, is three questions in under two minutes. Your score, benchmark and method are shown immediately. The email is asked for only if you want the detailed report afterwards." },
       { q: "How much does it cost to work with M. K. Elango?",
-        a: "It depends on the layer, and every band is published rather than quoted on request. The six diagnostics are free. Shop items run ₹1,200 to ₹12,000. Events run from free to ₹2,50,000 a seat. Speaking is banded ₹8L to ₹35L. The six programs run ₹2L to ₹2cr over six weeks to twelve months. Coaching is ₹25L to ₹1cr and above per year on a twelve-month renewable term. Bands as at 26 August 2026." },
+        a: "It depends on the layer, and every band is published rather than quoted on request. The six diagnostics are free. Shop items run ₹1,200 to ₹12,000. Events run from free to ₹2,50,000 a seat. Speaking is banded ₹8L to ₹35L. The six programs run ₹1L to ₹1cr over six weeks to twelve months. Coaching is ₹25L to ₹1cr and above per year on a twelve-month renewable term. Program bands as at 27 November 2026; all other bands as at 26 August 2026." },
       { q: "What is the difference between a Program, an Event and Coaching?",
         a: "By commitment shape, not by topic. If it has a syllabus and a defined outcome and runs again, it is a Program. If it has a date and a room and happens once, it is an Event. If it has M. K. Elango in it personally and repeatedly, on your agenda, it is Coaching. Explore is free and Shop is a purchase." },
       { q: "Does M. K. Elango coach one-to-one?",
@@ -134,15 +134,15 @@ module.exports = {
   "/programs/": {
     pageType: "CollectionPage",
     title: "Advisory Programs — Six Installations",
-    description: "Six advisory programs ordered by altitude, from a six-week market-entry sprint to a twelve-month installation. Every price band is published: ₹2L to ₹2cr.",
+    description: "Six advisory programs ordered by altitude, from a six-week market-entry sprint to a twelve-month installation. Every price band is published: ₹1L to ₹1cr.",
     primaryEntity: "The Elango Programs",
     keywords: ["business strategy advisory programmes India", "family business advisory programme", "executive strategy programme India", "corporate transformation programme", "founder advisory programme Gulf", "strategy consulting price bands"],
-    answer: "M. K. Elango runs six programs, each attached to one book and one altitude: The Moonshot Intensive, The Coherence Audit, The Accelerated Organization Program, AI Flywheel: The 90-Day Start, Reach, Read, Run Installation and The CCi Sprint. They run from six weeks to twelve months, with published price bands from ₹2L to ₹2cr.",
+    answer: "M. K. Elango runs six programs, each attached to one book and one altitude: The Moonshot Intensive, The Coherence Audit, The Accelerated Organization Program, AI Flywheel: The 90-Day Start, Reach, Read, Run Installation and The CCi Sprint. They run from six weeks to twelve months, with published price bands from ₹1L to ₹1cr.",
     faqs: [
       { q: "What is the difference between a Program, an Event and Coaching?",
-        a: "By commitment shape, not by topic. A Program has a curriculum and a defined outcome and runs again — six of them, six weeks to twelve months, ₹2L to ₹2cr. An Event has a date and a room and happens once — half a day to two days, free to ₹2,50,000. Coaching has Elango in it personally and repeatedly, on your agenda — twelve months renewable, ₹25L to ₹1cr and above per year." },
+        a: "By commitment shape, not by topic. A Program has a curriculum and a defined outcome and runs again — six of them, six weeks to twelve months, ₹1L to ₹1cr. An Event has a date and a room and happens once — half a day to two days, free to ₹2,50,000. Coaching has Elango in it personally and repeatedly, on your agenda — twelve months renewable, ₹25L to ₹1cr and above per year." },
       { q: "How much do the programs cost?",
-        a: "Every band is published rather than quoted on request. The CCi Sprint is ₹2L–₹15L, AI Flywheel: The 90-Day Start ₹12L–₹75L, The Coherence Audit ₹18L–₹60L, Reach, Read, Run Installation ₹20L–₹90L, The Accelerated Organization Program ₹25L–₹1.2cr, and The Moonshot Intensive ₹45L–₹2cr. Bands are as at 26 August 2026 and are set by scope, headcount, asset count or workflow complexity." },
+        a: "Every band is published rather than quoted on request. The CCi Sprint is ₹1L–₹7.5L, AI Flywheel: The 90-Day Start ₹6L–₹37.5L, The Coherence Audit ₹9L–₹30L, Reach, Read, Run Installation ₹10L–₹45L, The Accelerated Organization Program ₹12.5L–₹60L, and The Moonshot Intensive ₹22.5L–₹1cr. Bands are as at 27 November 2026 and are set by scope, headcount, asset count or workflow complexity." },
       { q: "Which program should I start with?",
         a: "Altitude decides, not price. Portfolio questions go to The Moonshot Intensive or The Coherence Audit; organisational speed to The Accelerated Organization Program; AI spend that is not compounding to AI Flywheel; goal truth to Reach, Read, Run Installation; market entry to The CCi Sprint. Each has a free diagnostic attached, and running that first means the first working session starts from a reading." },
       { q: "Do I have to run a diagnostic before applying?",
@@ -156,10 +156,10 @@ module.exports = {
     description: "The Moonshot Intensive is a six-month programme for founders and family principals: a twenty-year objective, a ladder derived backwards, a funded gating rung.",
     primaryEntity: "The Moonshot Intensive",
     keywords: ["family business succession advisory India", "long-term strategy programme for founders", "portfolio strategy family business group", "capital architecture advisory", "family business constitution governance", "twenty-five year objective planning"],
-    answer: "The Moonshot Intensive is a six-month closed-cohort programme for founders and family principals declaring a twenty-year objective and building the ladder beneath it. It runs the Chapter 17 Moonshot test, derives each rung backwards from the objective, funds the gating rung, and scores every asset on the Coherence Matrix. Six organisations a year; ₹45L to ₹2cr.",
+    answer: "The Moonshot Intensive is a six-month closed-cohort programme for founders and family principals declaring a twenty-year objective and building the ladder beneath it. It runs the Chapter 17 Moonshot test, derives each rung backwards from the objective, funds the gating rung, and scores every asset on the Coherence Matrix. Six organisations a year; ₹22.5L to ₹1cr.",
     faqs: [
       { q: "How much does The Moonshot Intensive cost?",
-        a: "₹45L to ₹2cr, banded by group size and by whether capital architecture is in scope. The band is published as at 26 August 2026 rather than quoted on request, because \"contact for pricing\" reads to a family office as the price depends on how rich you look. The programme runs six months as a closed cohort, combining in-person intensives with fortnightly working sessions." },
+        a: "₹22.5L to ₹1cr, banded by group size and by whether capital architecture is in scope. The band is published as at 27 November 2026 rather than quoted on request, because \"contact for pricing\" reads to a family office as the price depends on how rich you look. The programme runs six months as a closed cohort, combining in-person intensives with fortnightly working sessions." },
       { q: "Who is The Moonshot Intensive for?",
         a: "For a founder or a family principal who already has the capital and the appetite, and needs the ladder. It is not for organisations still deciding whether a long objective is worth having; it is for the ones who have decided and cannot get the structure to hold. Selection logic runs backwards from the Moonshot, and capital runs forwards from the Milk." },
       { q: "How long is it, and how many organisations are accepted?",
@@ -178,7 +178,7 @@ module.exports = {
     answer: "The Coherence Audit is a board-level diagnostic for diversified family business groups. It inventories every asset, applies one mechanism test to each — what does this build that the objective needs — and produces a weighted coherence score, a correlation map of which assets fail together, and a ranked list of what to stop. Eight to twelve weeks.",
     faqs: [
       { q: "How much does The Coherence Audit cost, and how long does it take?",
-        a: "₹18L to ₹60L, banded by asset count and by the number of operating jurisdictions, published as at 26 August 2026. It runs eight to twelve weeks at board level — document review, principal interviews and two working sessions — with one group taken at a time. Elango leads it directly with a two-person analysis team." },
+        a: "₹9L to ₹30L, banded by asset count and by the number of operating jurisdictions, published as at 27 November 2026. It runs eight to twelve weeks at board level — document review, principal interviews and two working sessions — with one group taken at a time. Elango leads it directly with a two-person analysis team." },
       { q: "Who is The Coherence Audit for?",
         a: "For a board or a family principal holding five or more operating businesses with no single answer to what they are collectively for. It is not a valuation exercise and it is not a turnaround: if you already know which units to exit, you do not need this. Presence is not coherence — a group can be profitable in every unit and still be structurally incoherent." },
       { q: "What is a coherence score?",
@@ -191,13 +191,13 @@ module.exports = {
   },
   "/programs/accelerated-organization/": {
     title: "Accelerated Organization Program — AQ",
-    description: "The Accelerated Organization Program scores twelve architectural traits, re-architects one workflow to run in parallel, and re-scores at day 90. ₹25L–₹1.2cr.",
+    description: "The Accelerated Organization Program scores twelve architectural traits, re-architects one workflow to run in parallel, and re-scores at day 90. ₹12.5L–₹60L.",
     primaryEntity: "The Accelerated Organization Program",
     keywords: ["organisational maturity assessment", "decision velocity measurement", "organisation design consulting India", "AQ score benchmark", "corporate transformation programme for CXOs", "reduce approval layers organisation"],
     answer: "The Accelerated Organization Program is a 90-day engagement, with an optional twelve-month track, that scores an organisation across twelve architectural traits on five maturity levels, benchmarks it against published industry averages, moves the three lowest-scoring Foundation or Quick-Win traits, runs one workflow re-architected to operate in parallel, and re-scores on the same instrument at day 90.",
     faqs: [
       { q: "How much does The Accelerated Organization Program cost?",
-        a: "₹25L to ₹1.2cr, banded by headcount and by whether the twelve-month track is included, published as at 26 August 2026. The core engagement is 90 days — assessment, pilot, re-score — with an in-person kickoff and a remote cadence, run with one organisation at a time. The AQ Score diagnostic in front of it is free." },
+        a: "₹12.5L to ₹60L, banded by headcount and by whether the twelve-month track is included, published as at 27 November 2026. The core engagement is 90 days — assessment, pilot, re-score — with an in-person kickoff and a remote cadence, run with one organisation at a time. The AQ Score diagnostic in front of it is free." },
       { q: "Who is it for?",
         a: "For a CEO, COO or transformation lead of a 200 to 20,000-person organisation with the authority to remove an approval layer, not merely to recommend removing one. It is not for organisations still deciding whether speed matters, and it is not a culture programme — nothing here is fixed by a workshop on urgency." },
       { q: "What is the AQ Score?",
@@ -210,13 +210,13 @@ module.exports = {
   },
   "/programs/ai-flywheel/": {
     title: "AI Flywheel: The 90-Day Start Program",
-    description: "A 90-day programme that puts one AI workflow into production with a measured baseline, a named human owner and a CORE governance wrapper. Band: ₹12L–₹75L.",
+    description: "A 90-day programme that puts one AI workflow into production with a measured baseline, a named human owner and a CORE governance wrapper. Band: ₹6L–₹37.5L.",
     primaryEntity: "AI Flywheel: The 90-Day Start",
     keywords: ["AI implementation framework", "enterprise AI adoption programme India", "AI pilot to production", "AI governance framework for enterprises", "90-day AI implementation programme", "agentic AI operating model"],
     answer: "AI Flywheel: The 90-Day Start takes a single workflow all the way into production in ninety days. It runs the DRIVE sequence — Diagnose, Resource, Implement, Validate, Expand — wrapped in CORE governance, and ends with a measured baseline, a named human owner, and a standardised pattern that makes the second workflow cheaper.",
     faqs: [
       { q: "How much does the 90-day AI Flywheel start cost?",
-        a: "₹12L to ₹75L, banded by workflow complexity and by whether data instrumentation is in scope, published as at 26 August 2026. Starts are open and rolling rather than cohort-based, on a weekly cadence. StartNet delivers the installation — Elango founded it — and he leads the Diagnose and Validate stages personally." },
+        a: "₹6L to ₹37.5L, banded by workflow complexity and by whether data instrumentation is in scope, published as at 27 November 2026. Starts are open and rolling rather than cohort-based, on a weekly cadence. StartNet delivers the installation — Elango founded it — and he leads the Diagnose and Validate stages personally." },
       { q: "What are DRIVE and CORE?",
         a: "DRIVE is the hub that turns the flywheel: Diagnose, Resource, Implement, Validate, Expand, run here in Build mode. CORE is the rim that keeps it true: Compliance, Openness, Responsibility, Empowerment, where the weakest pillar sets the ceiling. Governance is treated as the unlock rather than the brake, which is the part institutions come for. Expand is where compounding begins, by standardising the first win." },
       { q: "Who is it for, and who is it not for?",
@@ -229,13 +229,13 @@ module.exports = {
   },
   "/programs/reach-read-run/": {
     title: "Reach, Read, Run Installation — 365 Days",
-    description: "A 365-day programme that replaces the quarterly OKR ritual with Reaches whose numbers are read from systems of record and can say I don't know. ₹20L–₹90L.",
+    description: "A 365-day programme that replaces the quarterly OKR ritual with Reaches whose numbers are read from systems of record and can say I don't know. ₹10L–₹45L.",
     primaryEntity: "Reach, Read, Run Installation",
     keywords: ["OKR alternative for founders", "goal setting method for the agentic era", "replace OKRs with computed goals", "chief of staff planning cadence", "goal management installation India", "AI agents goal governance"],
     answer: "Reach, Read, Run Installation is a 365-day programme, in four movements, that replaces the quarterly OKR ritual with Reaches: goals carrying five fields — WHY, BAR, SOURCE, TRIGGER, STOP — whose numbers are read from systems of record and can say “I don’t know”. One Reach goes through all three gates first; ten installations run each year.",
     faqs: [
       { q: "How much does a Reach, Read, Run Installation cost?",
-        a: "₹20L to ₹90L, banded by the number of Reaches and systems of record, with the platform licence quoted separately; published as at 26 August 2026. It runs 365 days in four movements as an installation rather than a training, in working sessions with the people who hold the systems. Ten installations a year." },
+        a: "₹10L to ₹45L, banded by the number of Reaches and systems of record, with the platform licence quoted separately; published as at 27 November 2026. It runs 365 days in four movements as an installation rather than a training, in working sessions with the people who hold the systems. Ten installations a year." },
       { q: "How is Reach, Read, Run different from OKR?",
         a: "OKR has two artefacts a person declares. Reach, Read, Run has three moves a system runs, and one field a person owns. Each goal is a Reach Card — WHY, BAR, SOURCE, TRIGGER, STOP — where the number is computed from a system of record, never typed, and a missed bar reaches a named person with a proposal within hours." },
       { q: "Is this OKR training?",
@@ -256,7 +256,7 @@ module.exports = {
     answer: "The CCi Sprint is a six-week market-entry programme built on Copy, Customize, Innovate. Teams select a model already proven elsewhere, tear it down into a feature map, localise it across culture, economics, regulation, logistics and language, then add the innovate layer on a de-risked base. Available in Tamil and English.",
     faqs: [
       { q: "How much does The CCi Sprint cost?",
-        a: "₹2L to ₹15L, published as at 26 August 2026. MSME cohort pricing is materially lower and is published on the CCi Live page. The sprint runs six weeks with weekly working sessions, open to corporate teams and MSME cohorts, and it is available in Tamil and English." },
+        a: "₹1L to ₹7.5L, published as at 27 November 2026. MSME cohort pricing is materially lower and is published on the CCi Live page. The sprint runs six weeks with weekly working sessions, open to corporate teams and MSME cohorts, and it is available in Tamil and English." },
       { q: "Who delivers the CCi Sprint?",
         a: "Certified CCi practitioners deliver it under licence, with Elango reviewing every entry plan. That is what makes it the volume offer in the stack rather than the flagship: it carries the base, it feeds the funnel, and it is Tamil-language-first. The free CCi Readiness Assessment sits in front of it." },
       { q: "What is Copy, Customize, Innovate?",
@@ -525,7 +525,7 @@ module.exports = {
       { q: "How much does the AQ Score cost?",
         a: "The instrument is free and requires no account or email to start. The AQ Deep Report — trait-by-trait breakdown, the full benchmark set with sources and dates, and the three moves that shift the score fastest — is listed at ₹4,900. Payments are not yet connected; that figure is the intended band as at 26 August 2026." },
       { q: "What should I fix first after scoring?",
-        a: "The lowest-scoring Foundation or Quick-Win trait — not the most interesting one. A machine is held back by its weakest part, not its strongest, which is why a mixed profile is the most frustrating position: the accelerated traits are held to the pace of the traditional ones. The Accelerated Organization Program runs this as ninety days, then a twelve-month track, at ₹25L – ₹1.2cr banded by headcount." },
+        a: "The lowest-scoring Foundation or Quick-Win trait — not the most interesting one. A machine is held back by its weakest part, not its strongest, which is why a mixed profile is the most frustrating position: the accelerated traits are held to the pace of the traditional ones. The Accelerated Organization Program runs this as ninety days, then a twelve-month track, at ₹12.5L – ₹60L banded by headcount." },
     ]
   },
   "/diagnostics/flywheel-locator/": {
@@ -544,7 +544,7 @@ module.exports = {
       { q: "What is the difference between the Flywheel Locator and the AQ Score?",
         a: "The Flywheel Locator reads AI capability at the ENGINE altitude — what compounds over ninety days to five years — and scores out of 30 against a benchmark of 13. The AQ Score reads organisational architecture at the ORGANISATION altitude, three to five years, across twelve traits out of 60 against a benchmark of 27. Different instruments, different books." },
       { q: "What happens after the diagnostic?",
-        a: "The next ninety days belong to the weakest part; everything else waits. That is the programme AI Flywheel: The 90-Day Start — one workflow into production, measured honestly, with a named human owner — priced at ₹12L – ₹75L and banded by workflow complexity and whether data instrumentation is in scope. Starts are rolling rather than cohort-based." },
+        a: "The next ninety days belong to the weakest part; everything else waits. That is the programme AI Flywheel: The 90-Day Start — one workflow into production, measured honestly, with a named human owner — priced at ₹6L – ₹37.5L and banded by workflow complexity and whether data instrumentation is in scope. Starts are rolling rather than cohort-based." },
     ]
   },
   "/diagnostics/moonshot-test/": {
@@ -582,7 +582,7 @@ module.exports = {
       { q: "Who is this diagnostic for?",
         a: "Diversified groups, family business groups and boards holding several operating companies. The benchmark of 11 out of 25 is the median lite-matrix reading among diversified groups at first audit, graded [C] as at 26 August 2026. The lowest-scoring dimension is where the divestment conversation starts, and the instrument says so before you begin." },
       { q: "How much does the Coherence Audit cost?",
-        a: "The lite diagnostic is free. The full programme, The Coherence Audit, is priced at ₹18L – ₹60L, banded by asset count and the number of operating jurisdictions, and runs eight to twelve weeks at board level with one group at a time. It ends in a ranked list of what to stop." },
+        a: "The lite diagnostic is free. The full programme, The Coherence Audit, is priced at ₹9L – ₹30L, banded by asset count and the number of operating jurisdictions, and runs eight to twelve weeks at board level with one group at a time. It ends in a ranked list of what to stop." },
     ]
   },
   "/diagnostics/three-questions/": {
@@ -601,7 +601,7 @@ module.exports = {
       { q: "How long does The Three Questions take?",
         a: "Three questions and under two minutes — the shortest instrument on the site. It is free, needs no account and no email to start, and scores in the browser. The bands are 0–5 Ritual, 6–9 Dashboard, 10–12 Read, and 13–15 Routed or running. The benchmark of 6 was set on the earlier goal1 wording and is graded [C]." },
       { q: "What does the Reach, Read, Run programme involve?",
-        a: "Reach, Read, Run Installation runs 365 days across four movements and ends with an honest year-one scorecard. It is limited to ten installations a year and priced at ₹20L – ₹90L, banded by the number of Reaches and systems of record, with the platform licence quoted separately. The book is forthcoming; the diagnostic is free today." },
+        a: "Reach, Read, Run Installation runs 365 days across four movements and ends with an honest year-one scorecard. It is limited to ten installations a year and priced at ₹10L – ₹45L, banded by the number of Reaches and systems of record, with the platform licence quoted separately. The book is forthcoming; the diagnostic is free today." },
     ]
   },
   "/diagnostics/constitution-canvas/": {
@@ -637,7 +637,7 @@ module.exports = {
       { q: "How is CCi Readiness scored?",
         a: "Six stages, five levels each, giving 30 points: model selection, the tear-down, localisation, go-to-market, the innovate layer and entry metrics. The benchmark is 14, the median across CCi Live participants, graded [C] from workshop sampling as at 26 August 2026. Bands are 0–11 blank page risk, 12–19 copied but not customised, 20–25 ready to sprint, 26–30 entry-ready." },
       { q: "What does the CCi Sprint cost?",
-        a: "The diagnostic is free. The CCi Sprint is six weeks at ₹2L – ₹15L, open to corporate teams and MSME cohorts, with MSME cohort pricing materially lower and published on the CCi Live page. It is delivered by certified CCi practitioners under licence, with Elango reviewing every entry plan." },
+        a: "The diagnostic is free. The CCi Sprint is six weeks at ₹1L – ₹7.5L, open to corporate teams and MSME cohorts, with MSME cohort pricing materially lower and published on the CCi Live page. It is delivered by certified CCi practitioners under licence, with Elango reviewing every entry plan." },
     ]
   },
   "/books/": {
@@ -672,11 +672,11 @@ module.exports = {
       { q: "What free instruments come with the book?",
         a: "Two. Do You Actually Have a Moonshot? is the Chapter 17 test — seven questions, about three minutes, scored out of thirty-five against a benchmark of fifteen. The Coherence Matrix lite is the Chapter 22 instrument — five assets, five mechanisms, five questions, scored out of twenty-five against a benchmark of eleven. Both are free, need no email to start, and run on this site." },
       { q: "What is the difference between the book and the Coherence Audit?",
-        a: "The book is the argument and the instruments. The Coherence Audit is that argument run on your group: eight to twelve weeks, board level, one group at a time, with document review, principal interviews and two working sessions, in a published band of ₹18L–₹60L. It ends in a scored coherence matrix with published weightings, a correlation map, and a ranked list of what to stop." },
+        a: "The book is the argument and the instruments. The Coherence Audit is that argument run on your group: eight to twelve weeks, board level, one group at a time, with document review, principal interviews and two working sessions, in a published band of ₹9L–₹30L. It ends in a scored coherence matrix with published weightings, a correlation map, and a ranked list of what to stop." },
       { q: "Is this a book about Elon Musk?",
         a: "No. The origin was returning to the paperwork behind the popular story — filings, court records, loan agreements — and finding that almost none of the sequence was right. What survived was a structure rather than a personality, and the same arrangement then turned up in a Danish state utility, a Dutch machine shop and a carpet company in Georgia." },
       { q: "How long is the Moonshot Intensive and what does it cost?",
-        a: "Six months, run as a closed cohort of six organisations a year, combining in-person intensives with fortnightly working sessions. The published band is ₹45L–₹2cr, set by group size and whether capital architecture is in scope. It ends in a one-page portfolio with a named mechanism in every row, a funded gating rung with an owner and a date, and a scored Coherence Matrix." },
+        a: "Six months, run as a closed cohort of six organisations a year, combining in-person intensives with fortnightly working sessions. The published band is ₹22.5L–₹1cr, set by group size and whether capital architecture is in scope. It ends in a one-page portfolio with a named mechanism in every row, a funded gating rung with an owner and a date, and a scored Coherence Matrix." },
     ]
   },
   "/books/accelerated-organization/": {
@@ -693,7 +693,7 @@ module.exports = {
       { q: "Where does the industry benchmark of 27 come from?",
         a: "It is a composite of published organisational maturity assessments across mid-to-large enterprises, graded [B] as at 26 August 2026: the constituent studies are public, but the compositing is ours and has not been externally reviewed. It is published with the grade attached rather than presented as verified, and it will be restated when the first hundred graded assessments are complete." },
       { q: "What is the difference between the book and the Accelerated Organization Program?",
-        a: "The book supplies the twelve traits, the five maturity levels and the argument for architecture over exhortation. The programme runs it on one organisation at a time over 90 days, then a 12-month track: full assessment, industry benchmark, three traits chosen by score, a parallel-processing pilot in production, decision-velocity measurement, and a re-score at day 90. The published band is ₹25L–₹1.2cr." },
+        a: "The book supplies the twelve traits, the five maturity levels and the argument for architecture over exhortation. The programme runs it on one organisation at a time over 90 days, then a 12-month track: full assessment, industry benchmark, three traits chosen by score, a parallel-processing pilot in production, decision-velocity measurement, and a re-score at day 90. The published band is ₹12.5L–₹60L." },
     ]
   },
   "/books/ai-flywheel/": {
@@ -714,7 +714,7 @@ module.exports = {
       { q: "Why do eleven AI pilots produce nothing?",
         a: "Because pilots do not compound. A win that banks no data, no skill and no trust is a cost: nothing downstream depends on it. The wheel turns only when each layer hands the next a baton — a quick generative win pays for the data floor, the floor makes agents reliable — which is why the first ninety days target a single workflow taken all the way into production." },
       { q: "How much does the 90-day programme cost?",
-        a: "AI Flywheel: The 90-Day Start runs for 90 days on rolling starts, in a published band of ₹12L–₹75L set by workflow complexity and whether data instrumentation is in scope. Delivery is by StartNet, of which Elango is founder; he leads Diagnose and Validate personally. It ends with one workflow in production against a measured, dated baseline." },
+        a: "AI Flywheel: The 90-Day Start runs for 90 days on rolling starts, in a published band of ₹6L–₹37.5L set by workflow complexity and whether data instrumentation is in scope. Delivery is by StartNet, of which Elango is founder; he leads Diagnose and Validate personally. It ends with one workflow in production against a measured, dated baseline." },
     ]
   },
   "/books/reach-read-run/": {
@@ -733,7 +733,7 @@ module.exports = {
       { q: "Does Reach, Read, Run promise a return?",
         a: "No. There is no number on the cover — no multiple, no percentage, no transformation figure — because a book about measurement honesty that opened with a fabricated multiple would have lost its argument on the front. It includes a chapter on what breaks in year one and another on when the right advice is not to start at all." },
       { q: "Is the book available?",
-        a: "Not yet. Reach, Read, Run is complete and marked forthcoming until its ISBN is issued, and it must be described as unpublished. Its free instrument, The Three Questions, runs on this site today, and Reach, Read, Run Installation is open at ₹20L–₹90L, ten a year, banded by the number of Reaches and systems of record." },
+        a: "Not yet. Reach, Read, Run is complete and marked forthcoming until its ISBN is issued, and it must be described as unpublished. Its free instrument, The Three Questions, runs on this site today, and Reach, Read, Run Installation is open at ₹10L–₹45L, ten a year, banded by the number of Reaches and systems of record." },
     ]
   },
   "/books/cci/": {
@@ -752,7 +752,7 @@ module.exports = {
       { q: "What is the CoirGarden figure and how is it graded?",
         a: "CoirGarden did ₹8 crore in online sales in under two years applying the method, and that case is why it stopped being an observation and became a framework. Under the house standard the figure is graded [B] — claimed, pending sight of the underlying sales record — and it is published with the grade attached rather than removed. The entry is in the Evidence Log." },
       { q: "How much does the CCi Sprint cost?",
-        a: "Six weeks of weekly working sessions, open to corporate teams and MSME cohorts, in a published band of ₹2L–₹15L. MSME cohort pricing is materially lower and published on the CCi Live page. Delivery is by certified CCi practitioners under licence, with Elango reviewing every entry plan. It ends in a validated entry plan with a customisation map." },
+        a: "Six weeks of weekly working sessions, open to corporate teams and MSME cohorts, in a published band of ₹1L–₹7.5L. MSME cohort pricing is materially lower and published on the CCi Live page. Delivery is by certified CCi practitioners under licence, with Elango reviewing every entry plan. It ends in a validated entry plan with a customisation map." },
     ]
   },
   "/books/constitution-engine/": {

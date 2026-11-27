@@ -41,7 +41,7 @@ module.exports = function program(p) {
       ${K.field('Cohort', p.cohort)}
       ${K.field('Price band', `<span class="price">${p.price}</span>`)}
     </dl>
-    <p class="xs faint mt-sm rv">${p.priceNote} Bands as at ${site.asAt}.</p>
+    <p class="xs faint mt-sm rv">${p.priceNote} Bands as at ${p.asAt || site.asAt}.</p>
   </div>
 </section>
 

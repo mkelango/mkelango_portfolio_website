@@ -53,6 +53,12 @@ const evidenceStandard = [
 
 const evidenceLog = [
   {
+    date: '27 November 2026', type: 'Prices changed',
+    title: 'All six program bands halved',
+    body: 'Every program price band is now half what it was: The Moonshot Intensive ₹22.5L – ₹1cr (was ₹45L – ₹2cr), The Coherence Audit ₹9L – ₹30L (was ₹18L – ₹60L), The Accelerated Organization Program ₹12.5L – ₹60L (was ₹25L – ₹1.2cr), AI Flywheel: The 90-Day Start ₹6L – ₹37.5L (was ₹12L – ₹75L), Reach, Read, Run Installation ₹10L – ₹45L (was ₹20L – ₹90L) and The CCi Sprint ₹1L – ₹7.5L (was ₹2L – ₹15L). Program bands are now stated as at 27 November 2026. Coaching, speaking, event and shop prices are unchanged.',
+    grade: null
+  },
+  {
     date: '12 November 2026', type: 'Link added',
     title: 'knowledgeinvestor.org is live and linked',
     body: 'knowledgeinvestor.org is now live as the Knowledge Investor Institute, so the Knowledge Investor page links to it, no longer marks it as launching, and describes it in the Institute’s own terms rather than as a planned platform. It is still not counted among the four ventures on this site.',

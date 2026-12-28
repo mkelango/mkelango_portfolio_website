@@ -18,7 +18,7 @@ function injectAEO(content, seo, path) {
     const block = `
 <section class="band band--tight band--flush-t on-ink aeo">
   <div class="wrap wrap--wide">
-    ${K.answerBlock({ a: seo.answer, updated: SEO.BUILD_DATE })}
+    ${K.answerBlock({ a: seo.answer, updated: seo.added || SEO.BUILD_DATE })}
   </div>
 </section>`;
     const i = out.indexOf('</section>');

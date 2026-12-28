@@ -1,10 +1,9 @@
 const { site } = require('../data/site');
-const { published: available, forthcoming: soon, WORDS } = require('../data/stack');
+const { published: available, boxSoon: soon, boxRest: rest, WORDS } = require('../data/stack');
 const K = require('../kit');
 
 module.exports = function boxedSet() {
   const n = WORDS[available.length];
-  const rest = soon.length === 1 ? 'The sixth ships' : `The other ${WORDS[soon.length].toLowerCase()} ship`;
   return `
 <section class="phero on-ink">
   <div class="field-bg" aria-hidden="true"></div>
@@ -55,8 +54,8 @@ module.exports = function boxedSet() {
     <div class="artgrid mt-xl">
       <div class="rv">
         ${K.kicker('Why a set')}
-        <h2 class="d2" style="margin-top:1rem">Because it is one argument, not five.</h2>
-        <p class="lede lede--wide mt-sm">Read individually these look like five business books on adjacent topics. Read in altitude order they are a single argument about structure, told at five heights — and the ladder printed on the slipcase is there so the order stays visible on the shelf.</p>
+        <h2 class="d2" style="margin-top:1rem">Because it is one argument, not a shelf.</h2>
+        <p class="lede lede--wide mt-sm">Read individually these look like separate business books on adjacent topics. Read in altitude order they are a single argument about structure, told at different heights — and the ladder printed on the slipcase is there so the order stays visible on the shelf.</p>
         <p class="sm mute mt">You do not have to read them in sequence. But knowing which altitude your problem lives at is the whole point of owning the set rather than one book.</p>
       </div>
       <aside class="aside-sticky rv" id="order">

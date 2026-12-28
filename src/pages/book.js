@@ -1,5 +1,5 @@
 const { site } = require('../data/site');
-const { stack, boxLine } = require('../data/stack');
+const { stack, boxLine, inkOf } = require('../data/stack');
 const { diagnostics } = require('../data/diagnostics');
 const { evidenceStandard } = require('../data/misc');
 const { programs } = require('../data/programs');
@@ -10,7 +10,8 @@ const md = t => t.split('\n\n').map(p =>
 
 const MARKS = {
   mmm: K.layersMark, flywheel: K.flywheelMark, tao: K.traitsMark, rrr: K.reachCardMark,
-  cci: K.cciMark, constitution: K.constitutionMark
+  cci: K.cciMark, constitution: K.constitutionMark,
+  loop: K.loopMark, leap: K.leapMark
 };
 
 module.exports = function book(b) {
@@ -218,7 +219,7 @@ ${diag ? `
       if (!rel) return `
         <div class="tc rv" style="max-width:44rem;margin-inline:auto">
           <h2 class="d2">Where this book leads</h2>
-          <p class="lede mx-auto mt-sm" style="max-width:44ch">This one is the case rather than the method. The five methods it tests are the rest of the stack.</p>
+          <p class="lede mx-auto mt-sm" style="max-width:44ch">${b.id === 'constitution' ? 'This one is the case rather than the method. The methods it tests are the rest of the stack.' : 'There is no programme for this book yet. The books it builds on are the rest of the stack.'}</p>
           <div class="flex ac jc wrapf gap-sm mt">${K.btn('The Stack', '/the-stack/', 'btn--solid btn--lg')}</div>
         </div>`;
       return `${K.shead({ k: 'The programme', h: 'Where this book gets installed.',
@@ -242,10 +243,10 @@ ${diag ? `
   <div class="wrap wrap--wide">
     ${K.rule()}
     <p class="kicker mt-lg mb">The rest of the stack</p>
-    <div class="covers rv" style="grid-template-columns:repeat(5,minmax(0,1fr))">
+    <div class="covers covers--rest rv">
       ${others.map(o => `<a class="cover-slot" href="/books/${o.slug}/" aria-label="${o.title}">
         ${K.cover(o, { w: 200 })}
-        <span class="cover-meta"><span class="mono" style="color:${o.colour}">${o.altitude}</span>
+        <span class="cover-meta"><span class="mono" style="color:${inkOf(o)}">${o.altitude}</span>
         <span class="cover-ttl">${o.title}</span></span></a>`).join('')}
     </div>
   </div>

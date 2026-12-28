@@ -1,5 +1,5 @@
 const { site } = require('../data/site');
-const { stack } = require('../data/stack');
+const { stack, inkOf } = require('../data/stack');
 const { shopInstruments, shopDigital } = require('../data/misc');
 const K = require('../kit');
 
@@ -27,12 +27,12 @@ module.exports = function shop() {
 
 <section class="band on-paper">
   <div class="wrap wrap--wide">
-    ${K.shead({ k: 'Books', h: 'Six books, ordered by altitude.', cta: K.tlink('All books', '/books/') })}
+    ${K.shead({ k: 'Books', h: 'Eight books, ordered by altitude.', cta: K.tlink('All books', '/books/') })}
     <div class="covers rv">
       ${stack.map(b => `<a class="cover-slot ${b.flagship ? 'is-flag' : ''}" href="/books/${b.slug}/" aria-label="${b.title}">
         ${K.cover(b, { w: b.flagship ? 300 : 240 })}
         <span class="cover-meta">
-          <span class="mono" style="color:${b.colour}">${b.altitude}</span>
+          <span class="mono" style="color:${inkOf(b)}">${b.altitude}</span>
           <span class="cover-ttl">${b.title}</span>
           ${b.status === 'forthcoming' ? '<span class="chip">Forthcoming</span>' : ''}
         </span></a>`).join('')}

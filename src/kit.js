@@ -236,7 +236,7 @@ function stackLadder(stack, { current, compact = false, linkBase = '/books/' } =
   return `<div class="stack ${compact ? 'stack--compact' : ''}" data-stagger="0.075">` + stack.map(b => {
     const soon = b.status === 'forthcoming';
     return `<a class="stk ${soon ? 'stk--soon' : ''}" href="${linkBase}${b.slug}/"
-        style="--stk-c:${b.colour}" ${current === b.id ? 'aria-current="true"' : ''}>
+        style="--stk-c:${compact && b.colour === '#F4F2EC' ? '#8E7130' : b.colour}" ${current === b.id ? 'aria-current="true"' : ''}>
       <span class="stk__alt">
         <span class="stk__altn">${b.altitude}</span>
         <span class="stk__hz">${b.horizon}</span>
@@ -495,6 +495,47 @@ function constitutionMark(w = 520) {
   </svg>`;
 }
 
+/** The AI Loop — one turn, seven steps, closed only when the last changes the first. */
+function loopMark(size = 460) {
+  const F = 'font-family="Outfit, Helvetica, Arial, sans-serif"', c = size / 2, R = size * 0.31;
+  const steps = ['SENSE', 'PROPOSE', 'DECIDE', 'APPROVE', 'ACT', 'RECORD', 'LEARN'];
+  const core = new Set([1, 2, 3]);
+  const at = (a, r) => [c + r * Math.cos(a), c + r * Math.sin(a)].map(v => +v.toFixed(1));
+  const ang = i => (-90 + i * 360 / 7) * Math.PI / 180;
+  return `<svg viewBox="0 0 ${size} ${size}" role="img" aria-label="The AI Loop: one turn in seven steps — sense, propose, decide, approve, act, record, learn — returning to the start" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="${c}" cy="${c}" r="${R}" fill="none" stroke="#5FB3C8" stroke-width="1.5" opacity=".5"/>
+    ${steps.map((s, i) => {
+      const [x, y] = at(ang(i), R), [lx, ly] = at(ang(i), R * 1.3), [mx, my] = at(ang(i + 0.5), R);
+      const deg = -90 + (i + 0.5) * 360 / 7 + 90, on = core.has(i);
+      return `<path d="M -4 -4 L 3 0 L -4 4" transform="translate(${mx} ${my}) rotate(${deg.toFixed(1)})" fill="none" stroke="#5FB3C8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="${x}" cy="${y}" r="15" fill="${on ? '#5FB3C8' : '#0E121A'}" stroke="#5FB3C8" stroke-width="1.5"/>
+      <text x="${x}" y="${y + 3.5}" text-anchor="middle" fill="${on ? '#0B0E14' : '#5FB3C8'}" ${F} font-size="10" font-weight="600">${i + 1}</text>
+      <text x="${lx}" y="${ly + 3}" text-anchor="middle" fill="rgba(244,242,236,.72)" ${F} font-size="10" letter-spacing="0.14em" font-weight="600">${s}</text>`;
+    }).join('')}
+    <text x="${c}" y="${c - 14}" text-anchor="middle" fill="rgba(244,242,236,.8)" ${F} font-size="13">AI proposes.</text>
+    <text x="${c}" y="${c + 5}" text-anchor="middle" fill="rgba(244,242,236,.8)" ${F} font-size="13">Code decides.</text>
+    <text x="${c}" y="${c + 24}" text-anchor="middle" fill="rgba(244,242,236,.8)" ${F} font-size="13">A person approves.</text>
+  </svg>`;
+}
+
+/** The Leap — seven leaps, one for every three years. Heights are drawn, not data. */
+function leapMark(w = 460) {
+  const F = 'font-family="Outfit, Helvetica, Arial, sans-serif"', h = Math.round(w * 0.5);
+  const leaps = ['REACH', 'LAYER', 'COPY', 'TURN', 'ACCELERATE', 'LOOP', 'LOCK'];
+  const x = i => 30 + i * (w - 60) / 7, y = i => h - 62 - Math.pow(i / 7, 1.7) * (h * 0.42);
+  return `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="The Leap: seven leaps from 2026 to 2047, one every three years — Reach, Layer, Copy, Turn, Accelerate, Loop, Lock" xmlns="http://www.w3.org/2000/svg">
+    <text x="20" y="24" fill="rgba(244,242,236,.42)" ${F} font-size="9" letter-spacing="0.2em">SEVEN LEAPS · THREE YEARS EACH</text>
+    <line x1="20" y1="${h - 34}" x2="${w - 20}" y2="${h - 34}" stroke="rgba(244,242,236,.13)"/>
+    ${leaps.map((l, i) => {
+      const x0 = x(i), x1 = x(i + 1), y0 = y(i), y1 = y(i + 1), m = (x0 + x1) / 2;
+      return `<path d="M ${x0.toFixed(1)} ${y0.toFixed(1)} Q ${m.toFixed(1)} ${(y1 - 46).toFixed(1)} ${x1.toFixed(1)} ${y1.toFixed(1)}" fill="none" stroke="#D0788A" stroke-width="2" stroke-linecap="round"/>
+      <text x="${m.toFixed(1)}" y="${h - 42}" text-anchor="middle" fill="#D0788A" ${F} font-size="8" letter-spacing="0.08em" font-weight="600">${l}</text>`;
+    }).join('')}
+    ${Array.from({ length: 8 }, (_, i) => `<circle cx="${x(i).toFixed(1)}" cy="${y(i).toFixed(1)}" r="3.5" fill="#F4F2EC"/>
+      <text x="${x(i).toFixed(1)}" y="${h - 18}" text-anchor="middle" fill="rgba(244,242,236,.5)" ${F} font-size="9">${2026 + i * 3}</text>`).join('')}
+  </svg>`;
+}
+
 /** Portrait slot — an honest placeholder, designed rather than apologised for. */
 function portraitSlot(label = 'ONE PORTRAIT') {
   return `<div class="portrait">
@@ -509,5 +550,5 @@ module.exports = {
   icon, esc, etag, figure, kicker, btn, tlink, rule, shead, crumb,
   field, fields, seats, lrow, card, railX, stackLadder, cover, headLines, time, honeypot,
   answerBlock, faqSection, factTable,
-  flywheelMark, layersMark, reachCardMark, traitsMark, cciMark, constitutionMark, portraitSlot, GRADE_DEF
+  flywheelMark, layersMark, reachCardMark, traitsMark, cciMark, constitutionMark, loopMark, leapMark, portraitSlot, GRADE_DEF
 };

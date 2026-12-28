@@ -40,7 +40,7 @@ const nav = [
     label: 'About', href: '/about/',
     children: [
       { label: 'The Story',      href: '/about/',            desc: 'One page. Four movements. No résumé.' },
-      { label: 'The Stack',      href: '/the-stack/',        desc: 'Six books. One argument. Five altitudes.' },
+      { label: 'The Stack',      href: '/the-stack/',        desc: 'Eight books. One argument. Eight altitudes.' },
       { label: 'The Portfolio',  href: '/the-portfolio/',    desc: 'Three layers, running live. This page is the audit.' },
       { label: 'Speaking',       href: '/speaking/',         desc: 'Keynotes, formats, and what I will not do.' },
       { label: 'Press Kit',      href: '/press/',            desc: 'Bio, portrait, framework diagrams, fact sheet.' }
@@ -90,8 +90,8 @@ const nav = [
   {
     label: 'Shop', href: '/shop/',
     children: [
-      { label: 'Books',                 href: '/books/',            desc: 'All six, individually' },
-      { label: 'The Elango Stack',      href: '/shop/the-stack/',   desc: 'The boxed set — five books, one argument' },
+      { label: 'Books',                 href: '/books/',            desc: 'All eight, individually' },
+      { label: 'The Elango Stack',      href: '/shop/the-stack/',   desc: 'The boxed set — one argument, one box' },
       { label: 'Instruments',           href: '/shop/instruments/', desc: 'Printed workbooks and canvases' },
       { label: 'Digital',               href: '/shop/digital/',     desc: 'Deep reports, templates, self-paced courses' }
     ]
@@ -127,9 +127,11 @@ const footerCols = [
       { label: 'Milk, Mountain, Moonshot',   href: '/books/milk-mountain-moonshot/' },
       { label: 'The Accelerated Organization',href:'/books/accelerated-organization/' },
       { label: 'The AI Flywheel',            href: '/books/ai-flywheel/' },
-      { label: 'Reach, Read, Run',           href: '/books/reach-read-run/' },
       { label: 'Copy, Customize, Innovate',  href: '/books/cci/' },
-      { label: 'The Constitution Engine',    href: '/books/constitution-engine/' }
+      { label: 'Reach, Read, Run',           href: '/books/reach-read-run/' },
+      { label: 'The Constitution Engine',    href: '/books/constitution-engine/' },
+      { label: 'The AI Loop',                href: '/books/ai-loop/' },
+      { label: 'The Leap',                   href: '/books/the-leap/' }
     ]
   },
   {

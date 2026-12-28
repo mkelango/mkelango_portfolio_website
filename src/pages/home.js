@@ -1,5 +1,5 @@
 const { site } = require('../data/site');
-const { stack } = require('../data/stack');
+const { stack, inkOf } = require('../data/stack');
 const { programs } = require('../data/programs');
 const { events } = require('../data/events');
 const { coaching } = require('../data/coaching');
@@ -61,7 +61,7 @@ module.exports = function home() {
         <div class="hero-stack">
           <div class="flex ac jb mb-sm" style="padding-inline:.15rem">
             ${K.kicker('The Elango Stack')}
-            <span class="mono faint">FIVE ALTITUDES · ONE ARGUMENT</span>
+            <span class="mono faint">EIGHT BOOKS · ONE ARGUMENT</span>
           </div>
           ${K.stackLadder(stack, {})}
           <p class="xs faint" style="margin-top:1.1rem;padding-inline:.15rem">
@@ -105,7 +105,7 @@ module.exports = function home() {
     ${K.shead({
       k: 'The instruments',
       h: 'Don’t take my word for it.<br>Run the tests.',
-      lede: 'Six diagnostics from the six books. All free, all instant, all playable on the page. There is no email gate to start one — the gate is on the detailed report, where it belongs.',
+      lede: 'Six diagnostics from the stack. All free, all instant, all playable on the page. There is no email gate to start one — the gate is on the detailed report, where it belongs.',
       cta: K.tlink('All six instruments', '/diagnostics/')
     })}
 
@@ -146,7 +146,7 @@ module.exports = function home() {
     })}
 
     <div class="stats g-4 rv">
-      ${K.figure({ n: 5, label: 'Books complete in manuscript, with a sixth in draft', g: 'A', note: 'Five manuscripts complete and held in project, verifiable on request. One carries an ISBN: The AI Flywheel, second edition, 978-81-687762-3-4. Reach, Read, Run is complete and marked forthcoming until its ISBN is issued. The sixth is in draft and marked forthcoming everywhere it appears.' })}
+      ${K.figure({ n: 8, label: 'Books complete in manuscript, four of them available', g: 'A', note: 'Eight full manuscripts are held in project and verifiable on request. Four books are available. Reach, Read, Run, The Constitution Engine, The AI Loop and The Leap are complete in manuscript and marked forthcoming until published.' })}
       ${K.figure({ n: 10, suffix: '+', label: 'Years at StartNet, working with founders and MSMEs', g: 'B', note: 'Self-reported operating history. Company registration is public; the engagement count is not independently audited.' })}
       ${K.figure({ n: 8, suffix: ' cr', label: 'CoirGarden online sales in under two years, applying CCi', g: 'B', note: 'The origin case for the CCi framework. Regraded from a flat claim to [B] pending sight of the underlying sales record. See the Evidence Log.' })}
       ${K.figure({ n: 4, label: 'Ventures operating across the three layers', g: 'A', note: 'StartNet, elan1, Publytics and Think TN Foundation. Each is a registered entity with its own live property, listed on The Portfolio.' })}
@@ -261,8 +261,8 @@ module.exports = function home() {
   <div class="wrap wrap--wide">
     ${K.shead({
       k: 'The stack',
-      h: 'Five books. One argument.<br>Read at five altitudes.',
-      lede: 'Not a shelf. Each book answers one question at one altitude, and the sixth is the case that all five ran at once in a single organisation.',
+      h: 'Eight books. One argument.<br>Read at eight altitudes.',
+      lede: 'Not a shelf. Seven books each answer one question for an organisation. <em>The Leap</em>, the eighth, asks them all again for a state.',
       cta: K.tlink('How the stack works', '/the-stack/')
     })}
 
@@ -272,7 +272,7 @@ module.exports = function home() {
            style="--d:${(i * 0.06).toFixed(2)}s" aria-label="${b.title}">
           ${K.cover(b, { w: b.flagship ? 300 : 240 })}
           <span class="cover-meta">
-            <span class="mono" style="color:${b.colour}">${b.altitude}</span>
+            <span class="mono" style="color:${inkOf(b)}">${b.altitude}</span>
             <span class="cover-ttl">${b.title}</span>
             ${b.status === 'forthcoming' ? '<span class="chip">Forthcoming</span>' : ''}
           </span>

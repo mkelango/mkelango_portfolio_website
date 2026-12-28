@@ -20,7 +20,7 @@ module.exports = function diagnosticsIndex() {
         </h1>
       </div>
       <div class="rv" style="--d:.3s">
-        <p class="lede">Six instruments, one per book. Free, instant, and playable on the page. There is no email gate to start one — the gate sits on the detailed report, after you already have your answer.</p>
+        <p class="lede">Six instruments from the stack. Free, instant, and playable on the page. There is no email gate to start one — the gate sits on the detailed report, after you already have your answer.</p>
         <div class="flex ac wrapf gap-sm mt">
           <span class="chip chip--free">No account</span>
           <span class="chip chip--free">No email to start</span>

@@ -1,5 +1,5 @@
 const { site } = require('../data/site');
-const { stack, published, forthcoming, WORDS } = require('../data/stack');
+const { stack, published, boxRest, inkOf, WORDS } = require('../data/stack');
 const K = require('../kit');
 
 module.exports = function booksIndex() {
@@ -13,12 +13,12 @@ module.exports = function booksIndex() {
       <div>
         ${K.kicker('The books')}
         <h1 class="d1 lines" style="margin-top:1.25rem">
-          <span><span>Six books.</span></span>
+          <span><span>Eight books.</span></span>
           <span><span class="d-it">One argument.</span></span>
         </h1>
       </div>
       <div class="rv" style="--d:.3s">
-        <p class="lede">Ordered by altitude, not by publication date. Each one answers a single question at a single height, and each one ships with a free instrument you can run on this website.</p>
+        <p class="lede">Ordered by altitude, not by publication date. Seven books each answer one question for an organisation. <em>The Leap</em>, the eighth, asks them all again for a state. The first six already have a free instrument you can run on this website.</p>
         <div class="mt">${K.tlink('How the stack works', '/the-stack/')}</div>
       </div>
     </div>
@@ -31,7 +31,7 @@ module.exports = function booksIndex() {
       ${stack.map(b => `
         <article class="alt-row" style="--c:${b.colour}">
           <div class="alt-row__l">
-            <span class="mono" style="color:${b.colour};font-weight:600">${b.altitude}</span>
+            <span class="mono" style="color:${inkOf(b)};font-weight:600">${b.altitude}</span>
             <span class="mono faint" style="letter-spacing:.06em;text-transform:none">${b.horizon}</span>
             ${b.status === 'forthcoming' ? '<span class="chip chip--alert">Forthcoming</span>' : ''}
           </div>
@@ -56,10 +56,10 @@ module.exports = function booksIndex() {
   <div class="wrap wrap--wide">
     <div class="grid g-2" style="gap:clamp(2rem,5vw,4.5rem);align-items:center">
       <div class="rv">
-        <p class="pull">Five books, one argument.<br><em>Read at five altitudes.</em></p>
+        <p class="pull">Eight books, one argument.<br><em>Read at eight altitudes.</em></p>
       </div>
       <div class="rv" style="--d:.1s">
-        <p class="lede lede--wide">The boxed set collects the ${WORDS[published.length].toLowerCase()} published books. ${forthcoming.length === 1 ? 'The sixth ships' : `The other ${WORDS[forthcoming.length].toLowerCase()} ship`} to boxed-set buyers on publication, at no additional cost.</p>
+        <p class="lede lede--wide">The boxed set collects the ${WORDS[published.length].toLowerCase()} published books. <em>${boxRest}</em> to boxed-set buyers on publication, at no additional cost.</p>
         <div class="flex ac wrapf gap-sm mt">
           ${K.btn('The Elango Stack — boxed set', '/shop/the-stack/', 'btn--brass btn--lg')}
           ${K.btn('The instruments', '/diagnostics/', 'btn--ghost btn--lg')}

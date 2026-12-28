@@ -5,7 +5,7 @@ const K = require('../kit');
 
 module.exports = function explore() {
   const sections = [
-    { n: '01', t: 'Diagnostics', h: '/diagnostics/', d: 'Six instruments, one per book. Free, instant, playable on the page. The crown jewels of the free layer and the whole top of the funnel.', meta: ['6 instruments', 'No email to start'], c: '#2FA592' },
+    { n: '01', t: 'Diagnostics', h: '/diagnostics/', d: 'Six instruments from the stack. Free, instant, playable on the page. The crown jewels of the free layer and the whole top of the funnel.', meta: ['6 instruments', 'No email to start'], c: '#2FA592' },
     { n: '02', t: 'Ideas', h: '/ideas/', d: 'One structural argument each. Not blog posts, not listicles, not a content calendar. A fortnightly essay that has to earn its own existence.', meta: [`${ideas.length} essays`, 'Fortnightly'], c: '#C8A24A' },
     { n: '03', t: 'The Inevitable', h: '/show/', d: 'Conversations with people who made something certain — plus one recurring format: show me your portfolio and I will show you what it is actually optimising for.', meta: [`${showEpisodes.length} episodes`, 'Monthly'], c: '#5B8DEF' },
     { n: '04', t: 'The Evidence Log', h: '/evidence/', d: 'Published corrections and updated figures, tagged and dated. Nobody else in this category does this, which is exactly why it is here.', meta: [`${evidenceLog.length} entries`, 'Live'], c: '#B4472E' },

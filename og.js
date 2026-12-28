@@ -143,7 +143,7 @@ function card({ title, sub, kicker, accent, isHome }) {
 </div>
 <div class="rule"></div>
 <div class="row" style="margin-top:22px">
-  <div class="foot"><b>${isHome ? 'Five books · Six free instruments' : 'Make the impossible inevitable.'}</b></div>
+  <div class="foot"><b>${isHome ? 'Eight books · Six free instruments' : 'Make the impossible inevitable.'}</b></div>
   <div class="foot">${site.domain}</div>
 </div>
 </body></html>`;

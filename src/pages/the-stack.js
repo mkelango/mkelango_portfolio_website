@@ -1,5 +1,5 @@
 const { site } = require('../data/site');
-const { stack } = require('../data/stack');
+const { stack, inkOf } = require('../data/stack');
 const K = require('../kit');
 
 module.exports = function theStack() {
@@ -13,9 +13,9 @@ module.exports = function theStack() {
       <div>
         ${K.kicker('The Elango Stack')}
         <h1 class="d1 lines" style="margin-top:1.25rem">
-          <span><span>Five books.</span></span>
+          <span><span>Eight books.</span></span>
           <span><span>One argument.</span></span>
-          <span><span class="d-it">Read at five altitudes.</span></span>
+          <span><span class="d-it">Read at eight altitudes.</span></span>
         </h1>
       </div>
       <div class="rv" style="--d:.3s">
@@ -30,7 +30,7 @@ module.exports = function theStack() {
   <div class="wrap wrap--wide">
     <div class="hero-stack rv">
       <div class="flex ac jb wrapf gap-sm mb-sm" style="padding-inline:.15rem">
-        ${K.kicker('Five altitudes, plus the case')}
+        ${K.kicker('Seven for an organisation, one for a state')}
         <span class="mono faint">ALTITUDE · HORIZON · THE QUESTION IT ANSWERS</span>
       </div>
       ${K.stackLadder(stack, {})}
@@ -51,7 +51,7 @@ module.exports = function theStack() {
       ${stack.map(b => `
         <article class="alt-row" style="--c:${b.colour}">
           <div class="alt-row__l">
-            <span class="mono" style="color:${b.colour};font-weight:600">${b.altitude}</span>
+            <span class="mono" style="color:${inkOf(b)};font-weight:600">${b.altitude}</span>
             <span class="mono faint" style="letter-spacing:.06em;text-transform:none">${b.horizon}</span>
             <span class="mono faint" style="letter-spacing:.06em;text-transform:none">${b.layer}</span>
           </div>
@@ -83,14 +83,16 @@ module.exports = function theStack() {
       center: true
     })}
 
-    <div class="grid g-3" data-stagger="0.07">
+    <div class="grid g-4" data-stagger="0.07">
       ${[
         { q: '“We hold nine businesses and I could not tell you what any of them are for.”', a: 'Horizon', to: '/books/milk-mountain-moonshot/', c: '#C8A24A', i: '/diagnostics/coherence-matrix/' },
         { q: '“Every decision needs four approvals and nobody remembers why.”', a: 'Organisation', to: '/books/accelerated-organization/', c: '#2FA592', i: '/diagnostics/aq-score/' },
         { q: '“We have eleven AI pilots and nothing in production.”', a: 'Engine', to: '/books/ai-flywheel/', c: '#5B8DEF', i: '/diagnostics/flywheel-locator/' },
-        { q: '“Nobody can say which system the number in the board deck came from.”', a: 'Instrument', to: '/books/reach-read-run/', c: '#B4472E', i: '/diagnostics/three-questions/' },
         { q: '“We need to be in that market in ninety days and we are starting from nothing.”', a: 'Move', to: '/books/cci/', c: '#8E7130', i: '/diagnostics/cci-readiness/' },
-        { q: '“Show me one organisation where all five of these ran at once.”', a: 'Proof', to: '/books/constitution-engine/', c: '#F4F2EC', i: null }
+        { q: '“Nobody can say which system the number in the board deck came from.”', a: 'Instrument', to: '/books/reach-read-run/', c: '#B4472E', i: '/diagnostics/three-questions/' },
+        { q: '“We are moving fast and nothing tells us when to stop.”', a: 'Constraint', to: '/books/constitution-engine/', c: '#F4F2EC', i: '/diagnostics/constitution-canvas/' },
+        { q: '“Our AI makes the same mistakes it made six months ago, only faster.”', a: 'Motion', to: '/books/ai-loop/', c: '#5FB3C8', i: null },
+        { q: '“If this works for a company, could it work for a whole state?”', a: 'Home', to: '/books/the-leap/', c: '#D0788A', i: null }
       ].map(x => `
         <a class="card card--link inst-card" href="${x.to}" style="--c:${x.c}">
           <div class="card__body">
@@ -118,7 +120,7 @@ module.exports = function theStack() {
     <div class="grid g-2" style="gap:clamp(2rem,5vw,4.5rem);align-items:start">
       <div class="rv">
         ${K.kicker('The house signature')}
-        <h2 class="d2" style="margin-top:1rem">The evidence standard runs across all six.</h2>
+        <h2 class="d2" style="margin-top:1rem">The evidence standard runs across all eight.</h2>
         <p class="lede lede--wide mt-sm">Every figure in every book, and every figure on this website, carries a grade and an as-at date. It costs nothing, almost nobody does it, and it is the first thing a family-office diligence team checks.</p>
         <p class="mt-sm">${K.tlink('The Evidence Log', '/evidence/')}</p>
       </div>
@@ -135,7 +137,7 @@ module.exports = function theStack() {
 <section class="band on-ink closing" style="border-top:1px solid var(--hair)">
   <div class="wrap">
     <div class="tc rv" style="max-width:44rem;margin-inline:auto">
-      <p class="pull">Five books. One argument.<br><em>Six instruments you can run tonight.</em></p>
+      <p class="pull">Eight books. One argument.<br><em>Six instruments you can run tonight.</em></p>
       <div class="flex ac jc wrapf gap-sm mt-lg">
         ${K.btn('All six instruments', '/diagnostics/', 'btn--brass btn--lg')}
         ${K.btn('The books', '/books/', 'btn--ghost btn--lg')}

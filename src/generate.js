@@ -139,7 +139,7 @@ ${O}/evidence/. If you cite a number from this site, cite its grade with it.
 
 **Positioning word:** Inevitable. **Tamil register:** உறுதி (Uruthi) — certainty, resolve.
 
-**The Elango Stack — six books, five altitudes of one argument, plus a case:**
+**The Elango Stack — eight books, one argument — seven for an organisation, the eighth for a state:**
 
 | Altitude | Horizon | Book | The question it answers |
 |---|---|---|---|

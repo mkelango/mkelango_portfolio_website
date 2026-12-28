@@ -1,5 +1,7 @@
-/* The Elango Stack — six books, one ladder.
-   Not a shelf. Five altitudes of one argument, plus the case. */
+/* The Elango Stack — eight books, one argument.
+   Seven each answer one question for an organisation. The Leap, the eighth,
+   asks them all again for a state. Order, layer names and questions follow the
+   table printed at the back of The Leap. */
 
 const stack = [
   {
@@ -12,7 +14,7 @@ const stack = [
     title: 'Milk, Mountain, Moonshot',
     titleLines: ['Milk,', 'Mountain,', 'Moonshot'],
     colour: '#C8A24A',
-    question: 'What are you building, and who pays for it?',
+    question: 'How do you pay for the impossible while you build it?',
     prop: 'A moonshot with a ladder under it and a business that pays for it is not a gamble. It is a schedule.',
     makes: 'An objective 21 years out — because the ladder is derived backwards and the Milk pays the bill forwards.',
     status: 'available',
@@ -144,6 +146,49 @@ The first edition was a method for organisations. Then I watched learners and sc
   },
 
   {
+    id: 'cci',
+    slug: 'cci',
+    altitude: 'MOVE',
+    layer: 'The Entry Layer',
+    layerShort: 'Entry',
+    horizon: '90 days',
+    title: 'Copy, Customize, Innovate',
+    titleLines: ['Copy,', 'Customize,', 'Innovate'],
+    colour: '#8E7130',
+    question: 'How do you get to market before anyone else?',
+    prop: 'Almost nobody who succeeded started from a blank page.',
+    makes: 'Market entry — because you start from what already worked.',
+    status: 'available',
+    coverWords: ['COPY', 'CUSTOMIZE', 'INNOVATE'],
+    coverRule: 'THE ENTRY LAYER',
+
+    onePage: `Apple adapted Xerox's interface. Flipkart adapted Amazon's. The founders who insisted on total originality were the ones who ran out of money. The method is three moves in order. <strong>Copy</strong> a model that has already been proven — and study it properly rather than admiring it, which means a tear-down and a feature map, not a screenshot. <strong>Customize</strong> it to the market you actually operate in: language, payment rails, logistics, regulation, culture. <strong>Innovate</strong> on top of the customised base, where innovation is finally cheap because the foundation is already de-risked. Most entry failures are sequence failures — teams innovate first, on a foundation nobody has proven, in a market they have not localised for.`,
+
+    origin: `This is the first book I wrote and it is the one people in Tamil Nadu still stop me about. It came out of ten years at StartNet, working with hundreds of startups and MSMEs, and one pattern that kept appearing: **almost nobody who succeeded started from a blank page.** Apple adapted Xerox's interface. Flipkart adapted Amazon's. The founders who insisted on total originality were the ones who ran out of money.
+
+So: **Copy** a model that has already been proven, and study it properly rather than admiring it. **Customize** it to the market you actually operate in — language, payment, logistics, regulation, culture. **Innovate** on top of the customised base, where innovation is now cheap because the foundation is already de-risked.
+
+CoirGarden did ₹8 crore in online sales in under two years applying it. That is when I stopped calling it an observation and started calling it a framework.`,
+
+    contents: [
+      'Part I · The Blank Page Is a Tax', 'Part II · COPY',
+      'Choosing what is worth copying', 'The product tear-down', 'The feature map',
+      'Part III · CUSTOMIZE', 'Language and register', 'Payment and credit behaviour',
+      'Logistics and last mile', 'Regulation', 'Culture',
+      'Part IV · INNOVATE', 'Innovating on a de-risked base', 'Part V · CCi Metrics',
+      'Part VI · Cases from Tamil Nadu'
+    ],
+
+    situations: [
+      { s: 'You are entering a market someone has already proven elsewhere.', to: '/programs/cci-sprint/', t: 'The CCi Sprint' },
+      { s: 'Your innovation team keeps starting from a blank page.',          to: '/programs/cci-sprint/', t: 'CCi Sprint for corporates' },
+      { s: 'You run an MSME in Tamil Nadu and want this in Tamil.',           to: '/events/cci-live/', t: 'CCi Live' }
+    ],
+    instrument: 'cci-readiness',
+    note: 'CCi is the on-ramp, not the flagship. It carries the base, it feeds the funnel, and it is Tamil-language-first.'
+  },
+
+  {
     id: 'rrr',
     slug: 'reach-read-run',
     altitude: 'INSTRUMENT',
@@ -154,7 +199,7 @@ The first edition was a method for organisations. Then I watched learners and sc
     subtitle: 'How to Set Goals Bigger Than Your Headcount — and Run Them at the Speed of AI',
     titleLines: ['Reach,', 'Read,', 'Run'],
     colour: '#B4472E',
-    question: 'How far can you reach, what is true right now, and what runs next?',
+    question: 'How far can you reach, and who can stop what runs next?',
     prop: 'Reach like a founder. Read like an auditor. Run like a machine.',
     makes: 'Truth at machine speed — goals bigger than your headcount, numbers that can say “I don’t know”, and a named person who can always stop what happens next.',
     status: 'forthcoming',
@@ -205,52 +250,9 @@ The question underneath it is not a hard one. A quarterly review, forty-one slid
   },
 
   {
-    id: 'cci',
-    slug: 'cci',
-    altitude: 'MOVE',
-    layer: 'The Entry Layer',
-    layerShort: 'Entry',
-    horizon: '90 days',
-    title: 'Copy, Customize, Innovate',
-    titleLines: ['Copy,', 'Customize,', 'Innovate'],
-    colour: '#8E7130',
-    question: 'How do you get to market before anyone else?',
-    prop: 'Almost nobody who succeeded started from a blank page.',
-    makes: 'Market entry — because you start from what already worked.',
-    status: 'available',
-    coverWords: ['COPY', 'CUSTOMIZE', 'INNOVATE'],
-    coverRule: 'THE ENTRY LAYER',
-
-    onePage: `Apple adapted Xerox's interface. Flipkart adapted Amazon's. The founders who insisted on total originality were the ones who ran out of money. The method is three moves in order. <strong>Copy</strong> a model that has already been proven — and study it properly rather than admiring it, which means a tear-down and a feature map, not a screenshot. <strong>Customize</strong> it to the market you actually operate in: language, payment rails, logistics, regulation, culture. <strong>Innovate</strong> on top of the customised base, where innovation is finally cheap because the foundation is already de-risked. Most entry failures are sequence failures — teams innovate first, on a foundation nobody has proven, in a market they have not localised for.`,
-
-    origin: `This is the first book I wrote and it is the one people in Tamil Nadu still stop me about. It came out of ten years at StartNet, working with hundreds of startups and MSMEs, and one pattern that kept appearing: **almost nobody who succeeded started from a blank page.** Apple adapted Xerox's interface. Flipkart adapted Amazon's. The founders who insisted on total originality were the ones who ran out of money.
-
-So: **Copy** a model that has already been proven, and study it properly rather than admiring it. **Customize** it to the market you actually operate in — language, payment, logistics, regulation, culture. **Innovate** on top of the customised base, where innovation is now cheap because the foundation is already de-risked.
-
-CoirGarden did ₹8 crore in online sales in under two years applying it. That is when I stopped calling it an observation and started calling it a framework.`,
-
-    contents: [
-      'Part I · The Blank Page Is a Tax', 'Part II · COPY',
-      'Choosing what is worth copying', 'The product tear-down', 'The feature map',
-      'Part III · CUSTOMIZE', 'Language and register', 'Payment and credit behaviour',
-      'Logistics and last mile', 'Regulation', 'Culture',
-      'Part IV · INNOVATE', 'Innovating on a de-risked base', 'Part V · CCi Metrics',
-      'Part VI · Cases from Tamil Nadu'
-    ],
-
-    situations: [
-      { s: 'You are entering a market someone has already proven elsewhere.', to: '/programs/cci-sprint/', t: 'The CCi Sprint' },
-      { s: 'Your innovation team keeps starting from a blank page.',          to: '/programs/cci-sprint/', t: 'CCi Sprint for corporates' },
-      { s: 'You run an MSME in Tamil Nadu and want this in Tamil.',           to: '/events/cci-live/', t: 'CCi Live' }
-    ],
-    instrument: 'cci-readiness',
-    note: 'CCi is the on-ramp, not the flagship. It carries the base, it feeds the funnel, and it is Tamil-language-first.'
-  },
-
-  {
     id: 'constitution',
     slug: 'constitution-engine',
-    altitude: 'PROOF',
+    altitude: 'CONSTRAINT',
     layer: 'The Case',
     layerShort: 'The Case',
     horizon: '5 years',
@@ -258,7 +260,7 @@ CoirGarden did ₹8 crore in online sales in under two years applying it. That i
     subtitle: 'How a Company Wrote Its Limits Before It Had Anything to Lose — and Grew Faster Than Any Business in History',
     titleLines: ['The', 'Constitution', 'Engine'],
     colour: '#F4F2EC',
-    question: 'What stops it — and who decides?',
+    question: 'Why do limits written early decide who may buy?',
     prop: 'A constraint is cheapest, most credible and most binding at the exact moment it is least necessary.',
     makes: 'The proof — and the correction. A five-year case that tests all five frameworks and reports where they break.',
     status: 'forthcoming',
@@ -298,11 +300,128 @@ Three locks, three loops, one law — and a debit column I have not hidden.`,
       { s: 'You run a ₹200-crore business with no AI in it at all.',               to: '/diagnostics/constitution-canvas/', t: 'The Constitution Canvas' }
     ],
     instrument: 'constitution-canvas',
-    note: 'This is the capstone, not the sixth item. Part V runs all five prior frameworks against one live case as falsification testing — and Chapter 22 issues the two places the case corrects me.',
+    note: 'This is the book that tests the others. Part V runs the five frameworks before it against one live case as falsification testing — and Chapter 22 issues the two places the case corrects me.',
     cautions: [
       'The title names the mechanism, not the company. No trademark on the cover, and no number either — figures go inside, tagged and dated.',
       'Chapter 15 and Chapter 16 get written before Chapter 1. If the debit column can be written honestly and the framework still stands, there is a book. If not, that is worth discovering early.',
       'The useful life of the narrative is twelve to eighteen months, anchored to the listing. Ship inside that window or it becomes a history rather than an argument.'
+    ]
+  },
+
+  {
+    id: 'loop',
+    slug: 'ai-loop',
+    altitude: 'MOTION',
+    layer: 'The Learning Layer',
+    layerShort: 'Learning',
+    horizon: '90 days a loop',
+    title: 'The AI Loop',
+    subtitle: 'How Any Organization Turns Every Action Into Compounding Intelligence',
+    titleLines: ['The', 'AI', 'Loop'],
+    colour: '#5FB3C8',
+    question: 'How does every action make the next one better?',
+    prop: 'Workflows execute. Loops improve.',
+    makes: 'Work that learns — because the outcome of every action comes back and changes the next decision.',
+    status: 'forthcoming',
+    inBox: false,
+    coverWords: ['THE', 'AI', 'LOOP'],
+    coverRule: 'THE LEARNING LAYER · FORTHCOMING',
+
+    onePage: `A workflow does the same job the same way every time. A loop does the job, sees what happened, and does it better next time. Three actions sit at its centre: <strong>AI proposes. Code decides. A person approves.</strong> Around them, one turn has seven steps — sense, propose, decide, approve, act, record, learn — and the turn is closed only when the outcome changes the next one. That is the single number the book asks you to count: the <strong>Closed Turn</strong>. Four larger loops compound around the core. <strong>Ontology</strong> asks what is true in our business. <strong>Autonomy</strong> asks who may act alone, and how far. <strong>Sovereign</strong> asks who is in control, and where. <strong>Standard</strong> asks who else adopts the way we work. A loop without a gate is a liability; a gate without a loop is a museum. The method is the word itself: Locate the loop, Own its meaning, Operate it behind gates, Prove it and spread it.`,
+
+    origin: `I watched the same mistake happen in a hundred rooms. The work was done, the result came in, and nobody let the result change the next piece of work.
+
+Let me tell you about a woman I will call Meena. She is an illustration, but you have met her. She ran accounts payable at a mid-sized manufacturer near Hosur. Every morning her team found the same three kinds of error: a wrong tax code, a duplicate bill, a price that did not match the order. They were good at fixing them. And every morning the same three came back, because nothing they learned ever reached the start of the line. Then the company bought an AI tool. Within a month it was making the same three mistakes, faster.
+
+**"We did not need a faster pair of hands," she said. "We needed the work to remember."** That sentence is the seed of this book.
+
+My earlier books built the pieces. *The AI Flywheel* showed what compounds. *The Accelerated Organization* showed what shape a company must take. This one joins them into a single rhythm any organisation can run.`,
+
+    contents: [
+      'Part One · After the Workflow',
+      'Ch. 1 · Workflows Execute, Loops Improve', 'Ch. 2 · The Open Loop', 'Ch. 3 · AI Proposes, Code Decides, A Person Approves', 'Ch. 4 · Loops Without Gates, Gates Without Loops',
+      'Part Two · The Core Loop',
+      'Ch. 5 · Anatomy of a Turn', 'Ch. 6 · The Kind of Action', 'Ch. 7 · The Closed Turn', 'Ch. 8 · Loop Speed', 'Ch. 9 · Seven Ways a Loop Breaks',
+      'Part Three · The Four Loops',
+      'Ch. 10 · The Ontology Loop', 'Ch. 11 · The Autonomy Loop', 'Ch. 12 · The Sovereign Loop', 'Ch. 13 · The Standard Loop', 'Ch. 14 · The Loop Engine Assembled',
+      'Part Four · Every Industry Is a Loop',
+      'Ch. 15 · The Industry Loop', 'Ch. 16 · Loops Now', 'Ch. 17 · Loops Next', 'Ch. 18 · Trillions of Turns', 'Ch. 19 · One Loop to a Hundred Billion',
+      'Part Five · Now Check It',
+      'Ch. 20 · Seven Books, One Loop', 'Ch. 21 · Where Loops Lie', 'Ch. 22 · Three Counter-Cases', 'Ch. 23 · The Name in the Loop',
+      'Part Six · Your Turn',
+      'Ch. 24 · The Loop Gate', 'Ch. 25 · Draw Your Loop Map', 'Ch. 26 · The LOOP Method', 'Ch. 27 · The Ninety-Day Loop Programme', 'Ch. 28 · The Loop Levels',
+      'Back matter · The Loop Instrument Suite, the Ninety-Day Planner and the Loop Charter'
+    ],
+
+    situations: [
+      { s: 'Our AI tool makes the same mistakes it made six months ago, only faster.', to: '/diagnostics/flywheel-locator/', t: 'The Flywheel Locator' },
+      { s: 'Our agents can run, and nobody will let them run where it matters.',      to: '/diagnostics/constitution-canvas/', t: 'The Constitution Canvas' },
+      { s: 'Nobody can say who decided, who approved, or where the record is.',        to: '/diagnostics/three-questions/', t: 'The Three Questions' }
+    ],
+    instrument: null,
+    note: 'Where to start depends on who you are. Leaders about to let agents act: Chapters 1, 3, 5 to 14 and 24 to 27. Founders choosing a loop to own: 1, 4, 7, 15 to 19 and 26. Sceptics: 21, 22 and 23 — if the argument fails, it fails there.'
+  },
+
+  {
+    id: 'leap',
+    slug: 'the-leap',
+    altitude: 'HOME',
+    layer: 'The State Layer',
+    layerShort: 'State',
+    horizon: '21 years, to 2047',
+    title: 'The Leap',
+    subtitle: '$7 Trillion TN by 2047 — How One State Can Give Every Child a Long, Learned and Free Life',
+    titleLines: ['The', 'Leap'],
+    colour: '#D0788A',
+    question: 'What if a whole state did it, for one child?',
+    prop: 'A number tells you how much. A name tells you who.',
+    makes: 'The same chance in life for a child born in any district of Tamil Nadu — with a date on which to admit it if we fail.',
+    status: 'forthcoming',
+    inBox: false,
+    coverWords: ['THE', 'LEAP'],
+    coverRule: 'THE STATE LAYER · FORTHCOMING',
+
+    onePage: `Seven earlier books each answer one question for an organisation. This one asks them all again for a state. On one January morning two babies are born in Tamil Nadu: Nila, in a bright Chennai hospital, and Kathir, in a village where the rain has not come. Most of us could guess whose life will be longer. The Leap is a plan to make that guess impossible. Seven trillion dollars by 2047 is only the price of the purpose; the child is the purpose. The plan runs in seven leaps, one for every three years — <strong>Reach, Layer, Copy, Turn, Accelerate, Loop, Lock</strong> — and each grows out of one of the earlier books. Its first rung is learning: the last budget cut and the first one raised. Every chapter prints the strongest case against itself, and the book names the date on which its own target should come down in public.`,
+
+    origin: `A number on a slide has never made anybody get up early. A child has.
+
+I have written several books about how companies can use artificial intelligence well. They have flywheels, loops and ladders in them, and I am fond of them. But a question kept coming back to me, like a goat to an open gate. **If all of this works for a company, could it work for a home?** My home is Tamil Nadu.
+
+People have started to speak of trillions. I have used such figures too. But I noticed something when they were read aloud in a hall. The people on the stage grew excited. The people serving the tea did not look up. The number had nothing to say to them. I wanted to write for the person with the tray — to say what it would mean for her daughter, in the town where she lives, by a date she could write on the wall.
+
+So I made two promises. That this book would be honest, and name the day on which you should stop believing in it. And that it would be simple, because a plan for everybody must be readable by everybody. I am not a politician, and this is not the plan of any party.`,
+
+    contents: [
+      'Prologue · Two Births, One Morning',
+      'Part One · Reach',
+      'Ch. 1 · The Number and the Child', 'Ch. 2 · The Honest Arithmetic', 'Ch. 3 · Three Futures, One Plan',
+      'Part Two · Layer',
+      'Ch. 4 · The $3 Trillion We Already Own', 'Ch. 5 · Seven Climbs at Once', 'Ch. 6 · The Rung That Holds the Rest',
+      'Part Three · Copy',
+      'Ch. 7 · Guangdong on the Bay of Bengal', 'Ch. 8 · Taiwan, by Way of Vietnam', 'Ch. 9 · Small Countries, Deep Skills',
+      'Part Four · Turn',
+      'Ch. 10 · The Gigawatt Coast', 'Ch. 11 · From Hours to Outcomes', 'Ch. 12 · Hands for the Intelligence',
+      'Part Five · Accelerate',
+      'Ch. 13 · The Accelerated State', 'Ch. 14 · The Skills Capital of the AI Age', 'Ch. 15 · The Research State',
+      'Part Six · Loop',
+      'Ch. 16 · Four Loops of a State', 'Ch. 17 · Thirty-Eight Districts, One Engine', 'Ch. 18 · The Founder State',
+      'Part Seven · Lock',
+      'Ch. 19 · Three Locks for Tamil Nadu', 'Ch. 20 · Who Owns the Seven', 'Ch. 21 · The Twenty-One-Year Scoreboard',
+      'Epilogue · Pongal, 2047', 'A Letter to Two People',
+      'Back matter · The Tamil Nadu Charter and thirty-eight district cards'
+    ],
+
+    situations: [
+      { s: 'I run a district, a department or a university and need a plan people can check.', to: '/contact/', t: 'Start a conversation' },
+      { s: 'I hear the trillion-dollar number and cannot see what it means for one child.',    to: '/the-stack/', t: 'The Stack' },
+      { s: 'I build companies here and want to know which climb is mine.',                     to: '/diagnostics/moonshot-test/', t: 'Do You Actually Have a Moonshot?' }
+    ],
+    instrument: null,
+    note: 'The $7 trillion figure is a goal, not a forecast. It is the author’s own proposal, graded [C] as at December 2026, stated in 2047 dollars including inflation. It is not the policy of the Government of Tamil Nadu or of any other body, and the book does not support or oppose any political party.',
+    cautions: [
+      'Nila and Kathir are imagined, and so is every person in a section called “A Story to Hold”. The dated fact that opens each chapter is always real.',
+      'Scenes set after 2026 are not forecasts. They are there because a plan has to be imagined before it can be built.',
+      'If you want to attack the argument, start with Chapters 2, 3 and 21, and then the section in every chapter that argues against it.'
     ]
   }
 ];
@@ -312,11 +431,18 @@ const bySlug = Object.fromEntries(stack.map(b => [b.slug, b]));
 
 /* The boxed-set line is derived from publication status, so marking a book
    forthcoming can never leave the shop promising it inside the box. */
-const WORDS = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six'];
+const WORDS = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight'];
 const published = stack.filter(b => b.status === 'available');
 const forthcoming = stack.filter(b => b.status === 'forthcoming');
-const boxLine = `${WORDS[published.length]} books, one argument, one box. ` +
-  (forthcoming.length === 1 ? 'The sixth ships on publication.'
-    : `The other ${WORDS[forthcoming.length].toLowerCase()} ship on publication.`);
 
-module.exports = { stack, byId, bySlug, published, forthcoming, boxLine, WORDS };
+/* Which forthcoming books ship free to boxed-set buyers. That is a commercial
+   promise, so a new book stays out (inBox: false) until it is deliberately made. */
+const boxSoon = forthcoming.filter(b => b.inBox !== false);
+const boxRest = boxSoon.length === 1 ? `${boxSoon[0].title} ships`
+  : `${boxSoon.map(b => b.title).join(' and ')} ship`;
+const boxLine = `${WORDS[published.length]} books, one argument, one box. ${boxRest} on publication.`;
+
+/* Accent for text on a light band: the Constitution cover's off-white would vanish. */
+const inkOf = b => b.colour === '#F4F2EC' ? '#8E7130' : b.colour;
+
+module.exports = { stack, byId, bySlug, published, forthcoming, boxSoon, boxRest, boxLine, inkOf, WORDS };

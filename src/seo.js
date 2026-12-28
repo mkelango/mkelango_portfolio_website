@@ -49,7 +49,7 @@ function personNode() {
     description:
       'Strategist working with family business groups and AI-era founders on portfolio ' +
       'architecture, organisational velocity, AI compounding, computed goal systems and ' +
-      'fast market entry. Author of five books.',
+      'fast market entry. Author of eight books.',
     knowsAbout: [
       'Portfolio architecture', 'Family business governance', 'Organisational velocity',
       'AI implementation strategy', 'Goal systems', 'Market entry strategy',
@@ -159,8 +159,8 @@ function webPageNode({ path, title, description, crumbs, seo, type = 'WebPage', 
     isPartOf: { '@id': ID.website },
     about: { '@id': ID.person },
     inLanguage: path === '/ta/' ? 'ta-IN' : 'en-IN',
-    datePublished: BUILD_DATE,
-    dateModified: dateModified || BUILD_DATE,
+    datePublished: (seo && seo.added) || BUILD_DATE,
+    dateModified: dateModified || (seo && seo.added) || BUILD_DATE,
     author: { '@id': ID.person },
     publisher: { '@id': ID.org },
     primaryImageOfPage: path === '/404/'
@@ -212,7 +212,7 @@ function bookNode(b) {
       '@type': 'BookSeries',
       '@id': ID.stack,
       name: 'The Elango Stack',
-      description: 'Six books, one argument, read at five altitudes.',
+      description: 'Eight books, one argument, read at eight altitudes.',
       url: url('/the-stack/')
     },
     image: ogImageURL('/books/' + b.slug + '/'),

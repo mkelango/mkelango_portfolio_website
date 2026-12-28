@@ -29,7 +29,7 @@ const routes = [
     render: () => P('about')() },
 
   { path: '/the-stack/', title: 'The Stack',
-    desc: 'Six books, one argument, read at five altitudes — plus the case that all five ran at once.',
+    desc: 'Eight books, one argument. Seven answer one question each for an organisation; the eighth asks them all for a state.',
     render: () => P('the-stack')() },
 
   { path: '/the-portfolio/', title: 'The Portfolio',
@@ -84,7 +84,7 @@ const routes = [
     render: () => P('explore')() },
 
   { path: '/diagnostics/', title: 'Diagnostics',
-    desc: 'Six instruments from the six books. Free, instant, playable on the page. Run one tonight.',
+    desc: 'Six instruments from the stack. Free, instant, playable on the page. Run one tonight.',
     render: () => P('diagnostics')() },
 
   ...diagnostics.map(d => ({
@@ -127,7 +127,7 @@ const routes = [
     render: () => P('shop')() },
 
   { path: '/books/', title: 'Books',
-    desc: 'Six books, one argument, five altitudes. Ordered by altitude, not by publication date.',
+    desc: 'Eight books, one argument, eight altitudes. Ordered by altitude, not by publication date.',
     render: () => P('books')() },
 
   ...stack.map(b => ({
@@ -239,7 +239,7 @@ function schemaFor(path) {
       return [{
         '@type': 'BookSeries', '@id': SEO.ID.stack, name: 'The Elango Stack',
         url: SEO.url('/the-stack/'), author: { '@id': SEO.ID.person },
-        description: 'Six books, one argument, read at five altitudes.',
+        description: 'Eight books, one argument, read at eight altitudes.',
         hasPart: stack.map(b => ({ '@type': 'Book', name: b.title, url: SEO.url('/books/' + b.slug + '/'), abstract: b.question }))
       }];
     case '/ideas/':

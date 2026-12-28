@@ -53,6 +53,12 @@ const evidenceStandard = [
 
 const evidenceLog = [
   {
+    date: '28 December 2026', type: 'Stack extended',
+    title: 'The Elango Stack is now eight books',
+    body: 'Two books join the stack: *The AI Loop*, at the Motion layer, and *The Leap*, at the Home layer. Both are complete in manuscript and marked forthcoming. The order, layer names and questions now follow the table printed at the back of *The Leap*: Move comes before Instrument, the layer of *The Constitution Engine* is renamed from Proof to Constraint, and the questions for *Milk, Mountain, Moonshot*, *Reach, Read, Run* and *The Constitution Engine* are reworded. The count of complete manuscripts moves from five to eight. The boxed set is unchanged: the two new books are not part of it.',
+    grade: null
+  },
+  {
     date: '27 November 2026', type: 'Prices changed',
     title: 'Every other published price halved',
     body: 'Following the program bands, every other published price is now half what it was. Coaching: The Founder’s Table ₹30L – ₹50L+ a year (was ₹60L – ₹1cr+), The Board Seat ₹12.5L – ₹27.5L a year (was ₹25L – ₹55L), practitioner certification ₹1.75L (was ₹3.5L). Speaking: keynote ₹4L – ₹12.5L (was ₹8L – ₹25L), leadership offsite ₹6L – ₹17.5L (was ₹12L – ₹35L), board session ₹5L – ₹10L (was ₹10L – ₹20L). Events: The Inevitable Summit ₹22,500 – ₹92,500 (was ₹45,000 – ₹1,85,000), Moonshot Day ₹1,25,000 (was ₹2,50,000), The Chairman’s Table ₹37,500 (was ₹75,000), CCi Live ₹250 – ₹1,000 with a ₹250 student rate (was ₹500 – ₹2,000, student ₹500), the Flywheel Clinic ₹4,750 per team (was ₹9,500). Shop: printed instruments ₹600 – ₹1,600 (was ₹1,200 – ₹3,200), digital items ₹2,450 – ₹6,000 (was ₹4,900 – ₹12,000), the boxed set ₹2,400 (was ₹4,800). Every price band on the site is now stated as at 27 November 2026; seat counts, benchmarks and other figures keep their own dates.',

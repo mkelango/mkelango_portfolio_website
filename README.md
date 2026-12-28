@@ -93,7 +93,7 @@ Saffron-orange and green-white-orange combinations are avoided for the Tamil Nad
 
 1. **The Evidence Tag** — an inline `[A]` / `[B]` / `[C]` chip on every published figure,
    hoverable, carrying the source and an as-at date. Sitewide, no exceptions.
-2. **The Stack ladder** — the six-altitude diagram as a live navigational element rather
+2. **The Stack ladder** — the eight-altitude diagram as a live navigational element rather
    than a picture. It is the homepage hero: *the framework is the hero image.*
 3. **The Instrument card** — diagnostics that play inline, score in the browser, and gate
    the email on the *report*, never on entry.

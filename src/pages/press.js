@@ -1,5 +1,5 @@
 const { site } = require('../data/site');
-const { stack } = require('../data/stack');
+const { stack, inkOf } = require('../data/stack');
 const K = require('../kit');
 
 module.exports = function press() {
@@ -33,7 +33,7 @@ module.exports = function press() {
 
         <div class="mark-box mt" style="background:var(--surface)">
           <span class="mono faint">25 WORDS</span>
-          <p class="body-lg" style="margin-top:.8rem">M. K. Elango is a strategist working with family business groups and AI-era founders on portfolio architecture, organisational velocity and computed goal systems. He is the author of five books.</p>
+          <p class="body-lg" style="margin-top:.8rem">M. K. Elango is a strategist working with family business groups and AI-era founders on portfolio architecture, organisational velocity and computed goal systems. He is the author of eight books.</p>
         </div>
 
         <div class="mark-box mt-sm" style="background:var(--surface)">
@@ -44,7 +44,7 @@ module.exports = function press() {
         <div class="mark-box mt-sm" style="background:var(--surface)">
           <span class="mono faint">140 WORDS</span>
           <p class="body-lg" style="margin-top:.8rem">M. K. Elango is a strategist and author working with family business groups, unicorn and soonicorn founders, and large organisations across India, the Gulf and South-East Asia.</p>
-          <p class="body-lg" style="margin-top:.9rem">His work began with ten years at StartNet, where a single pattern across several hundred founders became <em>Copy, Customize, Innovate</em>. Four books followed, each answering one question at one altitude: <em>Milk, Mountain, Moonshot</em> on portfolio architecture, <em>The Accelerated Organization</em> on organisational velocity, <em>The AI Flywheel</em> on compounding AI capability, and <em>Reach, Read, Run</em> on computed goal systems. A sixth, <em>The Constitution Engine</em>, is in manuscript.</p>
+          <p class="body-lg" style="margin-top:.9rem">His work began with ten years at StartNet, where a single pattern across several hundred founders became <em>Copy, Customize, Innovate</em>. Seven books followed, the first four each answering one question at one altitude: <em>Milk, Mountain, Moonshot</em> on portfolio architecture, <em>The Accelerated Organization</em> on organisational velocity, <em>The AI Flywheel</em> on compounding AI capability, and <em>Reach, Read, Run</em> on computed goal systems. <em>The Constitution Engine</em>, on limits written early, <em>The AI Loop</em>, on work that learns, and <em>The Leap</em>, on Tamil Nadu to 2047, are forthcoming.</p>
           <p class="body-lg" style="margin-top:.9rem">He publishes an A/B/C evidence standard against every figure he prints, including on his own website, and maintains a public corrections log. He founded StartNet, elan1 and Publytics, and the independent Think TN Foundation.</p>
         </div>
 
@@ -63,7 +63,7 @@ module.exports = function press() {
         <div class="mark-box">
           <span class="kicker">Fact sheet</span>
           <div class="stats" style="margin-top:1rem;gap:1.25rem">
-            ${K.figure({ n: 5, label: 'Books complete in manuscript', g: 'A', note: 'Five manuscripts complete and held in project, verifiable on request. One carries an ISBN: The AI Flywheel, second edition, 978-81-687762-3-4. Reach, Read, Run is complete and marked forthcoming until its ISBN is issued. The sixth is in draft.' })}
+            ${K.figure({ n: 8, label: 'Books complete in manuscript', g: 'A', note: 'Eight full manuscripts are held in project and verifiable on request. Four books are available. Reach, Read, Run, The Constitution Engine, The AI Loop and The Leap are complete in manuscript and marked forthcoming until published.' })}
             ${K.figure({ n: 4, label: 'Ventures operating', g: 'A', note: 'StartNet, elan1, Publytics and Think TN Foundation. Each a registered entity with a live property.' })}
             ${K.figure({ n: 2026, dec: 0, label: 'Year this practice was founded', g: 'A', note: 'The advisory practice under this name. The underlying operating history at StartNet runs longer.' })}
           </div>
@@ -96,7 +96,7 @@ module.exports = function press() {
     ${K.shead({ k: 'Book covers', h: 'High-resolution covers.', lede: 'Available for review coverage. Books marked forthcoming must be described as unpublished.' })}
     <div class="covers rv">
       ${stack.map(b => `<div class="cover-slot">${K.cover(b, { w: 240 })}
-        <span class="cover-meta"><span class="mono" style="color:${b.colour}">${b.altitude}</span>
+        <span class="cover-meta"><span class="mono" style="color:${inkOf(b)}">${b.altitude}</span>
         <span class="cover-ttl">${b.title}</span>
         ${b.status === 'forthcoming' ? '<span class="chip chip--alert">Unpublished</span>' : ''}</span></div>`).join('')}
     </div>

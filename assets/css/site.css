@@ -488,7 +488,7 @@ body {
 .elegend__i { display: inline-flex; align-items: baseline; gap: .5rem; font-size: .775rem; color: var(--fg-mute); }
 
 /* ------------------------------------------------- 8. SIGNATURE — THE STACK */
-/*  Six altitudes of one argument. The framework is the hero image.           */
+/*  Eight altitudes of one argument. The framework is the hero image.           */
 
 .stack { display: grid; gap: 6px; }
 .stk {
@@ -836,8 +836,9 @@ button.chip[aria-pressed="true"] { background: var(--fg); color: var(--bg); bord
 .rv.in { opacity: 1; transform: none; transition: opacity .75s var(--ease-o) var(--d, 0s), transform .82s var(--ease-o) var(--d, 0s); }
 
 /* Line-clip reveal for display type */
-.lines > span { display: block; overflow: hidden; }
-.js .lines > span > span { transform: translateY(105%); }
+/* The padding keeps descenders (g, p, y) inside the clip; the margin cancels it out. */
+.lines > span { display: block; overflow: hidden; padding-bottom: .2em; margin-bottom: -.2em; }
+.js .lines > span > span { transform: translateY(128%); }
 .lines > span > span { display: block; transition: transform .95s var(--ease-o) var(--d, 0s); }
 .lines.in > span > span { transform: none; }
 
@@ -973,11 +974,12 @@ a.sr:focus, a.sr:focus-visible {
 
 /* Book cover slots */
 .covers {
-  display: grid; grid-template-columns: 1.26fr repeat(5, minmax(0,1fr));
+  display: grid; grid-template-columns: repeat(4, minmax(0,1fr));
   gap: clamp(.85rem, 2vw, 1.6rem); align-items: start;
 }
-@media (max-width: 1080px) { .covers { grid-template-columns: repeat(3, minmax(0,1fr)); } }
-@media (max-width: 560px)  { .covers { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+.covers--rest { grid-template-columns: repeat(7, minmax(0,1fr)); }
+@media (max-width: 1080px) { .covers--rest { grid-template-columns: repeat(4, minmax(0,1fr)); } }
+@media (max-width: 720px)  { .covers, .covers--rest { grid-template-columns: repeat(2, minmax(0,1fr)); } }
 
 .cover-slot { display: grid; gap: .9rem; }
 .cover-slot .cover {

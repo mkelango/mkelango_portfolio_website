@@ -19,7 +19,7 @@ module.exports = function knowledgeInvestor() {
         </h1>
       </div>
       <div class="rv" style="--d:.3s">
-        <p class="lede">A knowledge investor backs a company the way an angel does — early, at risk, for the long run. What goes in is not money. It is the methods, the instruments and the judgement in six books, put to work inside the company.</p>
+        <p class="lede">A knowledge investor backs a company the way an angel does — early, at risk, for the long run. What goes in is not money. It is the methods, the instruments and the judgement in eight books, put to work inside the company.</p>
         <p class="mono faint mt">THE GOAL · ONE HUNDRED AI STARTUPS</p>
       </div>
     </div>
@@ -88,8 +88,8 @@ module.exports = function knowledgeInvestor() {
 
 <section class="band on-ink">
   <div class="wrap wrap--wide">
-    ${K.shead({ k: 'What is invested', h: 'Six books, put to work.',
-      lede: 'The knowledge is not a personality. It is written down, tested and graded — six methods at six altitudes, each with a free instrument a founder can run before any conversation.',
+    ${K.shead({ k: 'What is invested', h: 'Eight books, put to work.',
+      lede: 'The knowledge is not a personality. It is written down, tested and graded — eight books at eight altitudes, with free instruments a founder can run before any conversation.',
       cta: K.tlink('The Stack', '/the-stack/') })}
     <div class="rv">${K.stackLadder(stack)}</div>
   </div>
